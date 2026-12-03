@@ -1,0 +1,88 @@
+
+ul.inPageLinks				{
+					display: block;
+					margin: 0px 0px 0px 9px;
+					padding: 0px;
+					list-style-type: none;
+					}
+ul.inPageLinks li			{
+					display: block;
+					margin: 0px;
+					padding: 0px;
+					margin: 0px;
+					}
+ul.inPageLinks a			{
+					margin: 0px 0px 0px 0px;
+					padding: 0px 0px 0px 0px;
+					font-family: CreativeBlock BB, Comic Sans MS, Sans serif;
+					font-size: 1.2em;
+					font-weight: bold;
+					text-decoration: none;
+					color: #E17500;
+					}
+
+ul.inPageLinks a:hover			{
+					text-decoration: underline;
+					color: #B63801;
+					}
+
+
+
+
+div.footerLinks				{
+					display: inline;
+					float: left;
+					background-color: transparent;
+					margin: 0px 0px 0px 250px;
+					padding: 18px 0px 0px 0px;
+					font-family: CreativeBlock BB, Comic Sans MS, Sans serif;
+					font-size: 1em;
+					}
+
+div.footerLinks ul			{
+					display: block;
+					list-style-type: none;
+					margin: 0px;
+					padding: 0px;
+					}
+div.footerLinks li			{
+					display: inline;
+					float: left;
+					padding: 0px 12px 0px 12px;
+					margin: 0px;
+					border-right: 3px solid #475A30;
+					}
+div.footerLinks li.lastLink		{
+					border-right: none;
+					}
+div.footerLinks a			{
+					display: block;
+					text-decoration: none;
+					color: #475A30;
+					}
+div.footerLinks a:hover			{
+					text-decoration: none;
+					color: #FFC000;
+					}
+
+/*
+     FILE ARCHIVED ON 04:46:31 Mar 13, 2013 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 08:14:29 Aug 10, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  capture_cache.get: 0.514
+  captures_list: 0.656
+  exclusion.robots: 0.073
+  exclusion.robots.policy: 0.06
+  esindex: 0.012
+  cdx.remote: 14.727
+  LoadShardBlock: 38.949 (3)
+  PetaboxLoader3.datanode: 55.284 (4)
+  load_resource: 89.694
+  PetaboxLoader3.resolve: 70.59
+*/

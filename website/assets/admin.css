@@ -1,0 +1,131 @@
+y  {background-color:#101511;color:#FDFF97;font-family:Verdana,Geneva,sans-serif;overflow:hidden;height:100%;width:100%}
+
+#logTable{height:15px;width:61%;}
+#logTable td { }
+
+#logTable2{ border: solid 1px #337722; border-collapse: collapse;}
+#logTable2 td { border: solid 1px #337722; }
+
+h1{color:#481;padding:5px 3px 0 3px;margin:2px 6px 0 6px;font-size:133%;line-height:134%}
+
+h3{cursor:default;}
+
+.gbot{background-color:#111;border:#151515 solid 2px;color:#444;padding:3px 6px;cursor:default;margin:2px 5px}
+.gbut{background-color:#040;border:#251 solid 2px;padding:3px 6px;cursor:default;margin:2px 5px}
+.gbut:hover{background-color:#560;color:white;border:#372 solid 2px;}
+
+h5{margin:5px 9px 4px;padding:2px;color:#481;font-size:89%; line-height:88%;}
+#mainframe h5{margin:5px 1px 4px; padding:2px; color:#481; }
+
+
+.menuButton{background-color:#040;border:#251 solid 2px;padding:3px 6px;cursor:default;margin:2px 9px}
+.menuButtonLevel2{background-color:#040;border:#251 solid 2px;padding:3px 6px;cursor:default;margin:2px 9px}
+.menuButtonLevel3{background-color:#040;border:#251 solid 2px;padding:3px 6px;cursor:default;margin:2px 9px; padding-left:30px}
+
+.menuButton:hover{background-color:#340;color:white;border:#372 solid 2px;}
+.menuButtonLevel2:hover{background-color:#340;color:white;border:#372 solid 2px;}
+.menuButtonLevel3:hover{background-color:#340;color:white;border:#372 solid 2px;}
+
+
+.Chi{background-color:#770;}.Clo{background-color:#440;}
+.bordno{margin:1px; padding:4px; }
+.borded{border:#AA8 solid 3px; margin:1px; padding:1px; }
+.bordhi{border:#FFE solid 3px; margin:1px; padding:1px; }
+.tabL{width:44%;float:left;display:inline-block;text-align:right;height:19px;vertical-align:middle;}
+.tabR{width:44%;float:left;display:inline-block;text-align:left;height:19px;vertical-align:middle;font-weight:bold;}
+.hovabord{background-color:#330;border:#883 solid 3px; margin:1px; padding:1px;}
+.hovabord:hover{background-color:#770;border:#CC9 solid 3px; margin:1px; padding:1px;}
+.hovaship{background-color:#303;border:#838 solid 3px; margin:1px; padding:1px;}
+.hovaship:hover{background-color:#707;border:#C9C solid 3px; margin:1px; padding:1px;}
+.hovaBORD{background-color:#770;border:#DD8 solid 3px; margin:1px; padding:1px;color:#FFE;}
+.hovaBORD:hover{background-color:#990;border:#FFE solid 3px; margin:1px; padding:1px;}
+.fl{}
+
+.hovasmall{font-size:69%;background-color:#440;border:#AA8 solid 1px; margin:1px; padding:1px;}
+.hovasmall:hover{background-color:#770;border:#FFE solid 1px; margin:1px; padding:1px;}
+.mr33{margin-right:33px}.mr7{margin-right:7px}
+.little{font-size:69%}.bloo{color:#21f}
+a{color:#4f4;}a:hover{color:#afa;}
+
+#leftframe p{margin:2px 8px}
+#menu_buttons p{margin:2px 8px}
+#pagetitle{height:44px}
+.leftframe { padding: 30px 0px 0px 20px; }
+
+textarea,input{background-color:#ffe;font-family:Trebuchet MS, Helvetica, sans-serif;border:green solid 1px;margin:0;padding:0;}
+textarea,input:hover{background-color:#fff;border:yellow solid 1px;}
+textarea,input.button{border:green solid 1px;margin:0 3px;padding:0 3px;}
+input.button{background-color:#bcb;text-shadow: 0px 2px 1px #f3fef3;}
+textarea,input.button:hover{border:orange solid 1px}
+
+.chat_nowt{background:transparent;}
+.chat_mute{background-image:url(images/icon/mute15.png);background-repeat:no-repeat;}
+.chat_hear{background-image:url(images/icon/hear15.png);background-repeat:no-repeat;}
+.chat_mail{background-image:url(images/icon/mail15.png);background-repeat:no-repeat;}
+.table
+{
+	background-color: #101511; color: #FDFF97; padding: 4px; border-color: #101511;
+	font-family:'Arial','Verdana',sans-serif;
+	font-size:11px;
+	font-size-adjust:none;
+	font-stretch:normal;
+	font-style:normal;
+	font-variant:normal;
+	font-weight:normal;
+}
+.table tr {background-color: #101511; border-color: #101511}
+.table th {background-color: #004400; color: #FDFF97; padding: 4px; border-color: #101511}
+.table td {background-color: #333300; color: #FDFF97; padding: 4px; border-color: #101511}
+
+.box {background-color:#030; }
+.subbox {margin: 0px 15px 10px 15px}
+
+.autocomplete {
+    font-family: Tahoma;
+    font-size: 8pt;
+    background-color: white;
+    border: 1px solid black;
+    position: absolute;
+    cursor: default;
+    overflow: auto;
+    overflow-x: hidden;
+}
+
+.autocomplete_item {
+    padding: 1px;
+    padding-left: 5px;
+    color: black;
+    width: 100%;
+}
+
+.autocomplete_item_highlighted {
+    padding: 1px;
+    padding-left: 5px;
+    color: white;
+    background-color: #0A246A;
+}
+
+.memberOnlyItem {
+    color: #55EE55;
+}
+/*
+     FILE ARCHIVED ON 04:49:28 Mar 13, 2013 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 08:14:17 Aug 10, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  capture_cache.get: 0.536
+  captures_list: 0.733
+  exclusion.robots: 0.088
+  exclusion.robots.policy: 0.073
+  esindex: 0.013
+  cdx.remote: 7.272
+  LoadShardBlock: 45.411 (3)
+  PetaboxLoader3.datanode: 56.39 (4)
+  load_resource: 79.081
+  PetaboxLoader3.resolve: 63.024
+*/

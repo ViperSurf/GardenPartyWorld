@@ -1,0 +1,590 @@
+/*
+	The CSS, XHTML and design is released under GPL:
+	http://www.opensource.org/licenses/gpl-license.php
+*/
+
+
+body {
+font-family:Verdana,Geneva,sans-serif;font-size:12px;border:0;margin:0;padding:0;/*color:#020;*/
+ /*background-color: #020;background-image:url(images/horiz.png);background-repeat:repeat-y;
+ background-position:center 0px;*/
+ text-align:center;
+}
+#page {
+	background-image:url(images/main.jpg);background-repeat:no-repeat;background-position:center 0px;
+	margin: 0px auto; padding: 0; width: 500px; text-align: left;
+}	
+#header{height:270px;width:490px;}#headerimg{	height:270px;width:490px	}
+
+
+#topnav{
+	position:relative;
+/*	background-image:url(images/fora-nav.gif);background-repeat:no-repeat;background-position:center 0px;*/
+  padding:9px 0 0 0;
+	margin:0px;display:block;
+	height:77px;width:500px;
+	top:-21px;left:0px;
+	font-family:GardenParty,Arial,Helvetica;
+	font-size:122%;
+	font-weight:normal;
+}
+#topnav a{color:white;}
+#topnav a:hover{color:#ff0;}
+#sidebar{
+	display:none;
+}
+	
+img,div {
+	behavior: url(images/iepngfix.htc);
+}
+.narrowcolumn {
+	margin: 0 ;
+	width: 500px;
+	padding: 0; /*background-image: url(Blog/wp-content/themes/default/images/frame-mid.png);*/
+	}
+	
+	
+.widecolumn {
+	margin: 0 auto;
+	width: 530px;
+	padding: 0; /*background-image: url(Blog/wp-content/themes/default/images/frame-mid.png);*/
+	}
+.navigation {
+	display: block;
+	position:relative;top:10px;left:0px;
+	text-align: center;
+	margin: 0 0px 0px;
+}
+
+
+
+.widget_categories{float:left;padding-left:9px;}
+.widget_archive{display:block;}
+#archives h2{color:white;}
+#archives a{color:yellow;}
+#archives{
+	padding-left:160px;
+	top:-88px;left:410px;width:360px;
+	height:66px;overflow:hidden;
+}
+
+/* End Sidebar */
+
+#content {
+/*	background-image:url(images/frame-mid.png);
+	background-repeat:repeat-y;*/
+}
+
+h1{font-family:GardenParty,Arial,Helvetica;color:#E17501;font-size:156%;font-weight:normal}
+h2{font-family:GardenParty,Arial,Helvetica;color:#A16101;font-size:133%;font-weight:normal}
+
+.post h2{
+	color:#E17501;font-family:GardenParty,Arial,Helvetica;
+	font-size:156%;
+	font-weight:normal;
+	margin:0.67em 0;
+}
+
+.post h3{
+	color:#E17501;font-family:GardenParty,Arial,Helvetica;
+}
+
+.widecolumn .entry p {
+	font-size: 1.05em;
+	}
+
+.narrowcolumn .entry, .widecolumn .entry {
+	line-height: 1.4em;
+	}
+
+.widecolumn {
+	line-height: 1.6em;
+	}
+
+.narrowcolumn .postmetadata {
+	text-align: center;
+	}
+
+
+#footer {
+	display:block;
+}
+
+small {
+	font-family: Arial, Helvetica, Sans-Serif;
+	font-size: 0.9em;
+	line-height: 1.5em;
+	}
+
+
+h1 {
+	text-align: center;
+	}
+
+#headerimg .description {
+	font-size: 1.2em;
+	text-align: center;
+	}
+
+
+h1, h1 a, h1 a:hover, h1 a:visited, #headerimg .description {
+	text-decoration: none;
+	color: white;
+	}
+
+h2 a, h2 a:visited, h3 a, h3 a:visited {
+	color: #333;
+	}
+
+h2, h2 a, h2 a:hover, h2 a:visited, h3, h3 a, h3 a:hover, h3 a:visited, #wp-calendar caption, cite {
+	text-decoration: none;
+	}
+
+.entry p a:visited {
+	color: #b85b5a;
+	}
+
+.commentlist li, #commentform input, #commentform textarea {
+	margin:0;
+}
+
+.commentlist li {
+	font-weight: bold;
+	}
+
+.commentlist li .avatar { 
+	float: right;
+	border: 1px solid #eee;
+	padding: 2px;
+	background: #fff;
+	}
+
+.commentlist cite, .commentlist cite a {
+	font-weight: bold;
+	font-style: normal;
+	font-size: 1.1em;
+	}
+
+.commentlist p {
+	font-weight: normal;
+	line-height: 1.5em;
+	text-transform: none;
+	}
+
+#commentform p {
+	font-family: 'Lucida Grande', Verdana, Arial, Sans-Serif;
+	}
+
+.commentmetadata {
+	font-weight: normal;
+	}
+
+
+
+
+
+small, .nocomments, .postmetadata, blockquote, strike {
+	color: #777;
+	}
+
+code {
+	font: 1.1em 'Courier New', Courier, Fixed;
+	}
+
+acronym, abbr, span.caps
+{
+	font-size: 0.9em;
+	letter-spacing: .07em;
+	}
+
+a, h2 a:hover, h3 a:hover {
+	color: #06c;
+	text-decoration: none;
+	}
+
+a:hover {
+	color: #147;
+	text-decoration: underline;
+	}
+
+#wp-calendar #prev a, #wp-calendar #next a {
+	font-size: 9pt;
+	}
+
+#wp-calendar a {
+	text-decoration: none;
+	}
+
+#wp-calendar caption {
+	font: bold 1.3em 'Lucida Grande', Verdana, Arial, Sans-Serif;
+	text-align: center;
+	}
+
+#wp-calendar th {
+	font-style: normal;
+	text-transform: capitalize;
+	}
+/* End Typography & Colors */
+
+
+
+
+.post {
+/*	margin: 0 7px 0px;*/
+	text-align: left;
+	}
+
+.post hr {
+	display: block;
+	}
+
+.narrowcolumn .postmetadata {
+	padding-top: 5px;
+	}
+
+.widecolumn .postmetadata {
+	margin: 30px 0;
+	}
+
+.widecolumn .smallattachment {
+	text-align: center;
+	float: left;
+	width: 128px;
+	margin: 5px 5px 5px 0px;
+}
+
+.widecolumn .attachment {
+	text-align: center;
+	margin: 5px 0px;
+}
+
+.postmetadata {
+	clear: left;
+}
+
+.clear {
+	clear: both;
+}
+
+#footer {
+	padding: 0;
+	margin: 0 auto;
+	width: 311px;
+	clear: both;
+	}
+
+#footer p {
+	margin: 0;
+	padding: 20px 0;
+	text-align: center;
+	}
+/* End Structure */
+
+
+
+/*	Begin Headers */
+h1 {
+	padding-top: 40px;
+	margin: 0 15px;
+	}
+h2 {
+	margin: 0 15px;
+	}
+
+h3 {
+	padding: 0;
+	margin: 15px 15px 15px;
+	}
+
+h3.comments {
+	padding: 0;
+	margin: 40px auto 20px ;
+	}
+/* End Headers */
+.bfont{height:16px}
+img { behavior: url(images/iepngfix.htc) }
+
+/* Begin Images */
+p img {
+	padding: 0;
+	max-width: 99%;
+	}
+
+/*	Using 'class="alignright"' on an image will (who would've
+	thought?!) align the image to the right. And using 'class="centered',
+	will of course center the image. This is much better than using
+	align="center", being much more futureproof (and valid) */
+
+img.centered {
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+	}
+
+img.alignright {
+	padding: 4px;
+	margin: 0 0 2px 7px;
+	display: inline;
+	}
+
+img.alignleft {
+	padding: 4px;
+	margin: 0 7px 2px 0;
+	display: inline;
+	}
+
+.alignright {
+	float: right;
+	}
+
+.alignleft {
+	float: left
+	}
+/* End Images */
+
+
+
+/* Begin Lists
+
+	Special stylized non-IE bullets
+	Do not work in Internet Explorer, which merely default to normal bullets. */
+
+html>body .entry ul {
+	padding: 0 0 0 35px;
+	margin: 0;
+	}
+
+html>body .entry li {
+	margin: 7px 0 8px 10px;
+	}
+
+.entry ul li:before, #sidebar ul ul li:before {
+	content: "";
+	}
+
+.entry ol {
+	padding: 0 0 0 35px;
+	margin: 0;
+	}
+
+.entry ol li {
+	margin: 0;
+	padding: 0;
+	}
+
+.postmetadata ul, .postmetadata li {
+	display: inline;
+	list-style-type: none;
+	list-style-image: none;
+	}
+
+
+#sidebar ul li {
+	list-style-type: none;
+	list-style-image: none;
+	margin-bottom: 15px;
+	}
+/*
+#sidebar ul p, #sidebar ul select {
+	margin: 5px 0 8px;
+	}
+
+#sidebar ul ul, #sidebar ul ol {
+	margin: 5px 0 0 10px;
+	}
+
+#sidebar ul ul ul, #sidebar ul ol {
+	margin: 0 0 0 10px;
+	}
+#sidebar ul ul li, #sidebar ul ol li {
+	margin: 3px 0 0;
+	padding: 0;
+	}
+*/
+ol li, #sidebar ul ol li {
+	list-style: decimal outside;
+	}
+
+/* End Entry Lists */
+
+form { margin: 2px 15px }
+
+/* Begin Form Elements */
+#searchform {
+	margin: 10px auto;
+	padding: 5px 3px;
+	text-align: center;
+	}
+
+#sidebar #searchform #s {
+	width: 108px;
+	padding: 2px;
+	}
+
+#sidebar #searchsubmit {
+	padding: 1px;
+	}
+
+.entry form { /* This is mainly for password protected posts, makes them look better. */
+	text-align:center;
+	}
+
+select {
+	width: 130px;
+	}
+
+#commentform input {
+	width: 170px;
+	padding: 2px;
+	margin: 5px 5px 1px 0;
+	}
+
+#commentform textarea {
+	width: 80%;
+	padding: 2px;
+	}
+
+#commentform #submit {
+	margin: 0;
+	float: right;
+	}
+/* End Form Elements */
+
+
+
+/* Begin Comments*/
+.alt {
+	display:block;position:relative;
+	background-color: #f8f8f8;
+	border-top: 1px solid #ddd;
+	border-bottom: 1px solid #ddd;
+	margin: 0;
+	padding: 10px;
+	 overflow:hidden;
+	}
+
+.commentlist {
+	padding: 0;
+	text-align: justify;
+	}
+
+.commentlist li {
+	margin: 15px 17px 3px;
+	padding: 5px 10px 3px;
+	list-style: none;
+	}
+
+.commentlist p {
+	margin: 10px 5px 10px 0;
+	}
+
+#commentform p {
+	margin: 5px 0;
+	}
+
+.nocomments {
+	text-align: center;
+	margin: 0;
+	padding: 0;
+	}
+
+.commentmetadata {
+	margin: 0;
+	display: block;
+	}
+/* End Comments */
+
+
+
+/* Begin Calendar */
+#wp-calendar {
+	empty-cells: show;
+	margin: 10px auto 0;
+	width: 155px;
+	}
+
+#wp-calendar #next a {
+	padding-right: 10px;
+	text-align: right;
+	}
+
+#wp-calendar #prev a {
+	padding-left: 10px;
+	text-align: left;
+	}
+
+#wp-calendar a {
+	display: block;
+	}
+
+#wp-calendar caption {
+	text-align: center;
+	width: 80%;
+	}
+
+#wp-calendar td {
+	padding: 3px 0;
+	text-align: center;
+	}
+
+#wp-calendar td.pad:hover { /* Doesn't work in IE */
+	background-color: #fff; }
+/* End Calendar */
+
+
+
+/* Begin Various Tags & Classes */
+acronym, abbr, span.caps {
+	cursor: help;
+	}
+
+acronym, abbr {
+	border-bottom: 1px dashed #999;
+	}
+
+blockquote {
+	margin: 15px 30px 0 10px;
+	padding-left: 20px;
+	border-left: 5px solid #ddd;
+	}
+
+blockquote cite {
+	margin: 5px 0 0;
+	display: block;
+	}
+
+.center {
+	text-align: center;
+	}
+
+hr {
+	display: none;
+	}
+
+a img {
+	border: none;
+	}
+
+/* End Various Tags & Classes*/
+
+/*
+     FILE ARCHIVED ON 06:59:32 Oct 12, 2012 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 12:09:32 Aug 10, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+*/
+/*
+playback timings (ms):
+  capture_cache.get: 0.379
+  captures_list: 0.536
+  exclusion.robots: 0.069
+  exclusion.robots.policy: 0.059
+  esindex: 0.008
+  cdx.remote: 4.99
+  LoadShardBlock: 177.82 (3)
+  PetaboxLoader3.datanode: 190.004 (7)
+  PetaboxLoader3.resolve: 202.523 (3)
+  load_resource: 229.053
+*/

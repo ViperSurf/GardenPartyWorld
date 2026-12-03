@@ -1,0 +1,765 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+	<title>Garden Party - Grow Your Own Fun!</title>
+	<meta name="MSSmartTagsPreventParsing" content="TRUE" />
+	<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+
+	<link rel="stylesheet" href="assets/inc/css/main.css" type="text/css" media="screen" />
+	<script type="text/javascript" src="assets/inc/js/jquery-1.4.2.js"></script>
+	<script type="text/javascript" src="assets/inc/gpi.js"></script>
+
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	
+			<meta name="keywords" content="GardenParty, Garden Party, Garden Party World, virtual world, safe, kids, children, games, gardening game, interactive, activities, quiz, puzzle, learn, virtual pet, chat, fun, party, online games for kids, chat with friends, customize, avatar, coloring game, colouring game, virtual pet, furniture, games for girls, games for boys, gardening, garden, sharing, trade, trophies, hangout, trade, gift, friends, play, collect, create, paint, website for kids, website for children, fishing, space, dancing, paintball, decoration, dress up, tree, house, faq, free, free to play" />
+		
+	<meta name="description" content="Garden Party is a magical virtual world where children can make friends, play games, grow items from seeds, trade, sell or gift and chat in a fun, friendly and safe social environment!"/>
+	<link rel="SHORTCUT ICON" href="assets/favicon.ico" type="image/x-icon" />
+	<link rel="meta" href="http://www.gardenpartyworld.com/labels.rdf" type="application/rdf+xml" title="ICRA labels" />
+
+
+	<script type="text/javascript">
+		var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+		document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+	</script>
+	<script type="text/javascript">
+		var pageTracker=_gat._getTracker("UA-6273242-1");pageTracker._trackPageview();
+	</script>
+
+		
+	<script type="text/javascript">
+		//<![CDATA[
+		function start() {
+			if (window.self == window.top) {
+				window.document.body.style.backgroundColor='#84B154';
+				window.document.body.style.backgroundRepeat='no-repeat';
+				window.document.body.style.backgroundPosition='center top';
+				window.document.body.style.backgroundImage="url('assets/images/home/GP_home_background4.jpg')";	
+				window.document.body.style.marginTop="110px";	
+				$("#footerHtml").html('<center><a href="index.html"><img border="0" src="assets/images/home/gp_home_bottun1.png"  onmouseover="swapImage(this, \'/images/home/gp_home_bottun2.png\')" onmouseout="swapImage(this, \'/images/home/gp_home_bottun1.png\')" /></a></center>');
+			}
+			else {
+				//alert('I am in frame');
+			}	
+		}
+		//]]>
+	</script>
+		
+<!--[if lte IE 6]>
+<script type="text/javascript">
+function correctPNG() // correctly handle PNG transparency in Win IE 5.5 & 6.
+{  
+   var arVersion = navigator.appVersion.split("MSIE")
+   var version = parseFloat(arVersion[1])
+   if ((version >= 5.5) && (document.body.filters)) 
+   {
+      for(var i=0; i<document.images.length; i++)
+      {
+         var img = document.images[i]
+		 
+         var imgName = img.src.toUpperCase()
+         if (imgName.substring(imgName.length-3, imgName.length) == "PNG")
+         {
+            var imgID = (img.id) ? "id='" + img.id + "' " : ""
+            var imgClass = (img.className) ? "class='" + img.className + "' " : ""
+            var imgTitle = (img.title) ? "title='" + img.title + "' " : "title='" + img.alt + "' "
+            var imgStyle = "display:inline-block;" + img.style.cssText 
+            if (img.align == "left") imgStyle = "float:left;" + imgStyle
+            if (img.align == "right") imgStyle = "float:right;" + imgStyle
+            if (img.parentElement.href) imgStyle = "cursor:hand;" + imgStyle
+            var strNewHTML = "<span " + imgID + imgClass + imgTitle
+            + " style=\"" + "width:" + img.width + "px; height:" + img.height + "px;" + imgStyle + ";"
+            + "filter:progid:DXImageTransform.Microsoft.AlphaImageLoader"
+            + "(src=\'" + img.src + "\', sizingMethod='scale');\"></span>" 
+            img.outerHTML = strNewHTML
+            i = i-1
+         }
+      }
+   } 
+  
+	function adjustBackgroundImage(index) {
+	    var backgroundImage = $(this).css('background-image');
+		if (backgroundImage != 'none' && backgroundImage.substring(backgroundImage.length - 5, backgroundImage.length - 2) == 'png')
+		{
+			backgroundImage = backgroundImage.substring(5, backgroundImage.length - 6);
+				//alert(backgroundImage); 
+			$(this).css('background-image', 'url("' + backgroundImage + '.gif")');
+			//alert('url("' + backgroundImage + '.gif")');
+			//$(this).css('background-image', 'none');
+			//$(this).css('filter', 'progid:DXImageTransform.Microsoft.AlphaImageLoader(src="' + backgroundImage + '", sizingMethod="scale")');
+		}
+	  }  
+	$('td').each(adjustBackgroundImage);
+	$('div').each(adjustBackgroundImage); 
+	
+	function adjustSubmitButton(index) {  
+		if ($(this).attr('type') == 'image') {
+			var img = $(this).attr('src'); 
+			if (img.substring(img.length-4, img.length) == '.png')
+			{ 
+				var imgGif = img.substring(1, img.length-4) + '.gif';
+				$(this).attr('src', imgGif);
+			}
+		}
+	}
+	
+	$('input').each(adjustSubmitButton);
+	
+	$("#lightwindow_container").css("background-image", "url('assets/images/home/popup_background.gif')");
+}
+window.attachEvent("onload", correctPNG);
+</script>
+<![endif]-->
+
+	
+
+</head>
+<body onload="start();">
+
+	<center>
+		<div style="width: 660px; "><script src="assets/inc/caller.js" type="text/javascript"></script>
+<style type="text/css">
+	#mainContainer{
+		width:760px;
+		text-align:left;
+		margin:0 auto;
+		border-left:1px solid #000;
+		border-right:1px solid #000;
+		height:100%;
+	}
+	
+	#topBar{
+		width:760px;
+		height:100px;
+	}
+	#leftMenu{
+		width: 120px;
+		padding-top:18px;
+		padding-right:10px;
+		float:left;
+	}
+	#mainContent{
+		/*width: 400px;*/
+		/*padding-right:10px;	*/
+		padding-right:2px;
+		float:left;
+	}
+	
+	#tutorial{
+		/*width: 400px;*/
+		/*padding-right:10px;	*/
+		padding-right:2px;
+		float:left;
+		display:none;
+	}
+	
+	.question{
+		cursor:pointer;
+	}
+	
+	.question:hover{
+		color:#C11;
+	}
+	
+	.useful{
+		float:right;
+		cursor:pointer;
+	}
+</style>
+<style type="text/css">
+	/*
+	General rules
+	*/
+
+	#dhtmlgoodies_slidedown_menu li{
+		list-style-type:none;
+		position:relative;
+	}
+	#dhtmlgoodies_slidedown_menu ul{
+		margin:0px;
+		padding:0px;
+		position:relative;
+
+	}
+
+	#dhtmlgoodies_slidedown_menu div{
+		margin:0px;
+		padding:0px;
+	}
+	/* 	Layout CSS */
+	#dhtmlgoodies_slidedown_menu{
+		/*width:145px;*/
+		width: 115px;
+		visibility:hidden;
+	}
+
+	/* All A tags - i.e menu items. */
+	#dhtmlgoodies_slidedown_menu a{
+		color: #0EA266;
+		text-decoration:none;
+		display:block;
+		clear:both;
+		width:90px;	
+		padding-left:2px;
+
+	}
+	
+	#dhtmlgoodies_slidedown_menu {
+		color: #0EA266;
+	
+	}
+	/*
+	A tags 
+	*/
+	#dhtmlgoodies_slidedown_menu .slMenuItem_depth1{	/* Main menu items */
+		margin-top:1px;
+		font-weight:bold;
+	}
+	#dhtmlgoodies_slidedown_menu .slMenuItem_depth2{	/* Sub menu items */
+		margin-top:1px;
+	}
+	#dhtmlgoodies_slidedown_menu .slMenuItem_depth3{	/* Sub menu items */
+		margin-top:1px;
+		font-style:italic;
+	}
+	#dhtmlgoodies_slidedown_menu .slMenuItem_depth4{	/* Sub menu items */
+		margin-top:1px;
+		font-style:italic;
+	}
+	#dhtmlgoodies_slidedown_menu .slMenuItem_depth5{	/* Sub menu items */
+		margin-top:1px;
+	}
+
+	#dhtmlgoodies_slidedown_menu .slideMenuDiv1 ul{
+		padding:1px;
+	}
+	#dhtmlgoodies_slidedown_menu .slideMenuDiv2 ul{
+		margin-left:5px;
+		padding:1px;
+	}
+	#dhtmlgoodies_slidedown_menu .slideMenuDiv3 ul{
+		margin-left:10px;
+		padding:1px;
+	}
+	#dhtmlgoodies_slidedown_menu .slMenuItem_depth4 ul{
+		margin-left:15px;
+		padding:1px;
+	}
+</style>
+	
+
+<!--[if IE 6]>
+<style>
+	#leftMenu{
+		padding-right: 0px;
+	}
+</style>
+<![endif]-->
+
+
+<script type="text/javascript" src="assets/inc/js/faq.js"></script>
+	
+<div id="leftMenu" style="position: fixed;">
+	<table class="gpwFont">
+		<tr>
+			<td align="center"><img border="0" src="assets/images/home/php_helpbutton_tut1.png" onmouseover="swapImage(this, 'assets/images/home/php_helpbutton_tut2.png')" onmouseout="swapImage(this, 'assets/images/home/php_helpbutton_tut1.png')"  onmouseup="showTutorial();"  alt='' /></td>
+		</tr>
+		<tr>
+			<td align="center"><img border="0" src="assets/images/home/php_helpbutton_faq1.png" alt='' /></td>
+		</tr>
+		<tr>
+			<td align="center">
+				<!-- START OF MENU -->
+				<div>
+				<div style="width: 110px; text-align: left; background: #959E6A; padding: 2px;">
+					<div id="dhtmlgoodies_slidedown_menu" style="width: 110px; background: #FFFFFF; color: #0EA266; margin: -4px 0 0 -4px; border: 2px solid #0EA266;">
+						<ul>
+							<li><a href="#" onmouseup="Horror(this);">All Issues</a>
+								<ul>
+									<li><a href="#" onmouseup="Horror(this);">Gameplay</a>
+										<ul>
+											<li><a href="#" onmouseup="Horror(this);">Items</a></li>
+											<li><a href="#" onmouseup="Horror(this);">Games</a></li>
+											<li><a href="#" onmouseup="Horror(this);">House</a></li>
+										</ul>
+									</li>
+									<li><a href="#" onmouseup="Horror(this);">Technical</a>
+										<ul>
+											<li><a href="#" onmouseup="Horror(this);">Website</a></li>
+										</ul>
+									</li>
+									<li><a href="#" onmouseup="Horror(this);">Membership</a></li>
+									<li><a href="#" onmouseup="Horror(this);">Social</a></li>
+									<li><a href="#" onmouseup="Horror(this);">How To's</a></li>
+								</ul>
+							</li>
+						</ul>
+					</div>
+				</div>
+				</div>
+				<!-- END OF MENU -->
+			</td>
+		</tr>
+		<tr>
+			<td>
+				<br/>Search:<br/>
+				<input id="search" type="text" size="10" value="" onkeyup="Filter();" />
+			</td>
+		</tr>
+	</table>
+</div>
+
+<div style="float: right;">
+
+<div id="faq">
+
+	<table width="530" border="0" cellspacing="0" cellpadding="0" align="center">
+	<tr>
+		<td style="width: 1px;"><img border="0" height="43" src="assets/images/home/spacer1x85.gif" alt='' /></td>
+		<td class="innerframe2Header">
+			<div class="innerframe2Title"></div>
+		</td>
+	</tr>
+	<tr>
+		<td style="width: 1px;"></td>
+		<td style="background-image: url('assets/images/home/php_helpframe_mid.png'); background-repeat: repeat-none;">
+			<center>
+				<div style="width:480px; text-align:left;">
+
+	<div id="mainContent">
+
+	<div id="welcome">
+	<p>
+		Welcome to the Garden Party Knowledge Base! Please select the category related to your question from the left menu.
+	</p>
+	</div>
+
+	<div id='E17' class='gameplay items'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How Do I Get RARE FISH For My Tank?</h3><div class='answer'>You need to fish for a long time - then when you see an odd-looking one different from the rest be sure to grab it - in the same way you catch a normal fish. They are VERY rare - and there is no set amount of time. It is random you see.
+<P>
+There are lots of different types of fish in Garden Party. At the moment you have 5 rare fish you can collect for your aquarium: Aquamak, Blue Bubba, Golden Sun, Peachy and Tiger-Lily. Have fun fishing!<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E1' class='gameplay games'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How do I play the games?</h3><div class='answer'>Walk from room to room and click on Pepe the owl to see how to play - he shows you what to do with pictures!<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E35' class='howtos'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How do I put rare fish in my aquarium?</h3><div class='answer'>When you go to your tree house, look in your storage box. Any rare fish you caught will be there.<br> Click on them and they will go in your aquarium. Once you put fish in your tank, you cannot remove them.<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E33' class='gameplay items'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How Do I Get the Easter Eggs, bunny ears and bunny suit?</h3><div class='answer'>These were limited edition items available only over Easter!<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E5' class='gameplay games'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>The Pop up question is like hide and seek.</h3><div class='answer'>First, Garden Party sends a message with a jumbled up word. Then, you need to find the character walking around Garden Party. This month  you have to find Mrs Alice Greenfingers. Finally,  if you are the first player to write the winning word correctly within the chat box in the place where the character is and you will win a prize. Good luck!<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E19' class='gameplay items'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How Do I Get the GOLDEN LION Suit?</h3><div class='answer'>One in 25 Lion seeds sold in the shop are golden lion suits - It is part luck and part hard work - but if they weren&apos;t rare then they wouldn&apos;t be special!<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E7' class='gameplay'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How can I earn lots of Orbs?</h3><div class='answer'>Fishing and the rocket basket ball game are great ways to earn lots of orbs - so is completing the jigsaw puzzle. If you have a spacesuit the Jet Mission game in space is a good way too!<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E18' class='gameplay items'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How Do I Get the POLAR BEAR Suit?</h3><div class='answer'>One in 50 Bear seeds sold in the shop are white polar bear suits - It is part luck and part hard work - but if they were not rare then they would not be special!<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E34' class='howtos'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How can I earn orbs?</h3><div class='answer'>Here are some of the ways you can earn orbs in Garden Party:<p>
+</p>
+<ul>
+<li>Play the fishing game in Jungle Falls or Lazy Lagoon</li>
+<li>Play the bee game in Jungle Falls</li>
+<li>Play the disco game in Timber Town</li>
+<li>Play the Jigsaw game in Rock Heights</li>
+<li>Play the colouring game in Rock Heights</li>
+<li>Play the paintball game in Rock Heights</li>
+<li>Play the Space game on the planet Alfafa</li>
+<li>Sell Food and items to Alf in his shop or other players in Buzz Market</li>
+</ul>
+If you want to know how to play any of the games click on the Pepe the Owl who you will see in each area and he will be happy to show you.
+<p></p><br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E8' class='howtos'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>Can I get Free VIG Membership?</h3><div class='answer'>I wish it were so that Garden Party could provide free VIG membership to all players. But as it takes a lot of hard-working people to bring this fun game to you so this is just not possible.<BR>
+You can continue to play Garden Party as a Free Gardener and can always choose to become a VIG Member Gardener for the full Garden Party experience anytime.<BR>
+I am sure you understand that membership is necessary to continue to make Garden Party World even more fun.
+<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E31' class='gameplay items'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How Do I Get the Headphones?</h3><div class='answer'>This was a limited edition item available only over the Christmas period!<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E36' class='howtos'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How can I fly?</h3><div class='answer'>First make sure you have a bee costume then click in the sky and you will turn into a bee. Then click on the ground when you want to change back into your character.<p>
+</p>
+How do I remove a friend from my friend list?
+<ol>
+1. Click on your friend list to open it, the little green book button with the yellow smiley<br>
+2. Click on the name of the friend you wish to block<br>
+3. Click on the remove button<br>
+</ol>
+If you change your mind you can always click on the friend you wish to add to open up their player card and then click on the plus sign.
+<p></p><br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E14' class='gameplay items'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How can I get rare items that are not in listed in the FAQ?</h3><div class='answer'>Some items players can get during special garden party events which will be announced on the blog and the newsletter. However there are other items hidden in garden party for players to discover and which are available for a limited time only.<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E20' class='gameplay items'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How Do I Get the DISCO GLASSES?</h3><div class='answer'>To get the disco glasses you need to be at the very top of the disco high score table when it resets itself (at midnight UK time / 7pm US Eastern time).<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E16' class='howtos'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>Where can I get a Snowdrop pet?</h3><div class='answer'>The Snowdrop pet will be available again during Winter Wonderland Season December to January. Until then if you want a Snowdrop pet you will have to find another player that has a Snowdrop who wishes to trade, sell or gift you this pet.<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E2' class='gameplay garden/house'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How do I climb up to my treehouse for the first time?</h3><div class='answer'>Go to your garden, grab the watering can and water the mushroom at the base of the tree at the back on the left. This will grow into the steps that lead up to your treehouse.<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E26' class='gameplay items'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How Do I Get the Zorro mask?</h3><div class='answer'>This was a limited edition item available only over the Christmas period!<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E15' class='howtos'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How can I fish?</h3><div class='answer'>To fish first of all you will need to check if you have a Duck Suit. If you don&apos;t have a Duck Suit then go to Alf&apos;s shop in Buzz Market and buy a Duck Seed. Once you have grown your Duck Suit you can either go to Lazy Lagoon or Jungle Falls click on Pepe the Owl who will explain in pictures exactly how to fish.<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E4' class='gameplay'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How do I fly as a bee?</h3><div class='answer'>You must have a bee suit to fly!<br>
+Once you have it click on the sky and you automatically put your bee suit and fly.<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E22' class='gameplay items'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How Do I Get the FISH HAT?</h3><div class='answer'>To get the fish hat you need to be at the very top of the fishing high score table when it resets itself (at midnight UK time / 7pm US Eastern time).<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E43' class='membership'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How soon does membership take effect?</h3><div class='answer'>Memberships will be activated as soon as payment is received. This will depend on the method of payment you choose.<p></p><p>
+Credit Card: Memberships purchased using the Credit Card payment option are activated instantaneously.</p><p>
+PayPal: Memberships purchased using PayPal are activated within 1 day.</p><p>
+Mail: Purchases made by mail may take up to 4 weeks to process.</p><p>
+If the appropriate amount of time has passed and you have not received your membership, please contact the GardenParty Billing Team at <a href="mailto:support@gardenpartyworld.com">support@gardenpartyworld.com</a></p><br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E27' class='gameplay items'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How Do I Get the Christmas themed items?</h3><div class='answer'>These were all limited edition items available only over the Christmas period!<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E24' class='gameplay items'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How Do I Get the red and white stripey top hat?</h3><div class='answer'>This is the prize you get for winning the art competition!<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E13' class='gameplay items'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>What does it mean that my inventory is full?</h3><div class='answer'>It is like a box which is too full to put anything else in as you have more than 200 items. So if you want to put more in then you need to get rid of some of the things inside. You can either give items to other players, sell items in buzz market or to Alf in the shop by clicking on him.
+
+<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E28' class='gameplay items'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How Do I Get the Blue Retros?</h3><div class='answer'>This was a limited edition item available only over the Christmas period!<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E23' class='gameplay items'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How Do I Get the LARGE AFRO?</h3><div class='answer'>To get the large afro you need to be at the very top of the paint basketball game by the rocket launch pad when it resets itself (at midnight UK time / 7pm US Eastern time).<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E25' class='gameplay items'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How Do I Get the Halloween themed items?</h3><div class='answer'>These were all limited edition items available only over the Halloween weekend!<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E32' class='gameplay items'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How Do I Get the Jamaican Hat?</h3><div class='answer'>This was a limited edition item available only over the Christmas period!<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E29' class='gameplay items'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How Do I Get the Viking hat?</h3><div class='answer'>This was a limited edition item available only over the Christmas period!<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E30' class='gameplay items'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How Do I Get the Sombrero?</h3><div class='answer'>This was a limited edition item available only over the Christmas period!<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E3' class='gameplay'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How do I change the way I look or get my accessories?</h3><div class='answer'>Click on yourself and then when the window appears, look at the very top right hand side. Notice a flashing yellow star to the right of your name on the edge of the window. Click on that and a new window will slide out.<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E9' class='howtos'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>Where is the basketball/rocket launch game and how do you play?</h3><div class='answer'>In Garden Party we have a Paintball game which looks like basketball. There is a stone door to the right of the painting game. That door opens for a short time after the colouring game is over. Go through the door and you will get to the Paintball game at the launch pad.<p>To play you need to pick up a coloured fuel ball, click on the green button when the gauge is in the right place to throw the fuel ball. Mix colours to refuel the space ship! </p><p>
+If you click on Pepe the owl he will give you picture instructions on how to play.
+</p><br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E61' class='technical'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>I have username or password errors?</h3><div class='answer'>Unable to login? Please check that your "caps lock" or "A" light on your keyboard is not on. If it is on, then press the "caps lock" key and try again.<p></p><p>
+If this does not fix your problem:<br>
+Please contact us at <a href="mailto:support@gardenpartyworld.com">
+support@gardenpartyworld.com</a>
+</p><p>
+If this does not fix your problem:<br>
+You may have a slow or lost connection.
+</p><p>
+Please see the lost connection help for more information.</p><br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E47' class='membership'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How do I renew my membership?</h3><div class='answer'>To renew your GardenParty membership, simply go to the Membership Page, and choose the membership package of your choice. As long as you use the same player name and password when renewing, your membership will pick up right from where it left off.<p><p>
+Note: If you currently have an active monthly recurring membership, you will not be allowed to renew your membership. You must first cancel your recurring billing and then renew your membership.</p><br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E72' class='howtos'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How can I change back from being a tomato monster?</h3><div class='answer'>After a few minutes the tomato monster costumes magic wears off. If you cant wait, all you have to do if you are a tomato monster is to click on your character to open your player card, click on the star and choose a costume. You will be a tomato monster no more.
+
+<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E45' class='membership'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>Can I transfer my membership to a different gardener?</h3><div class='answer'>Memberships are non-transferable.<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E38' class='membership'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>Which payment methods do you accept?</h3><div class='answer'>We accept payment by credit card, debit card and PayPal our prices are quoted in British pounds as GardenParty is based in the UK but your card will be debited in your home currency at the currency exchange rate determined by your bank.<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E65' class='howtos'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How do I change into a costume or wear an accessory?</h3><div class='answer'>Click on your character and a player card will come up then click on the star on the right hand side. Scroll until you see the costume or accessories you want to wear.<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E12' class='membership'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How Do I Change my Password?</h3><div class='answer'>In order to change your password or to receive a reminder as to what it may be, please email <a href="mailto:privacy@gardenpartyworld.com">privacy@gardenpartyworld.com</a><br>
+You can also change your settings when you log in to your Account.<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E11' class='social'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How do I enter the art competition? </h3><div class='answer'>You can email in your hand or computer drawn garden party themed pictures to <a href="mailto:general@gardenpartyworld.com">general@gardenpartyworld.com</a> by 15th of the month.<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E41' class='membership'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>Is there a family or group rate?</h3><div class='answer'>Family or group rates are not available.<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E10' class='social'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How do I enter the Creative Writing competition?</h3><div class='answer'>You can email your Garden Party themed stories to <a href="mailto:general@gardenpartyworld.com">general@gardenpartyworld.com</a> by end of the month.<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E55' class='technical'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>Loading takes forever?</h3><div class='answer'>There are a few things you can try if you are not able to load a page on GardenParty: 
+<p></p><p>
+1. Refresh or reload the web page. Look at the very top of your screen. Click on "View". You will see a list of choices. Click on "Refresh" or "Reload". You can also refresh or reload by clicking a button in your toolbar on top of the screen.
+</p><p>
+2. You can also check the  "Breaking News" on the Garden Party log in page. Check to see if something brand new has been added to the site. If it has, it might mean a lot of people are logging on at once to check it out. Wait a few minutes and try again.
+</p><p>
+3. You might just have a slow connection to the Internet. Please read My connection is slow? to find out more about this issue.
+</p><p>
+4. Sometimes you are able to download most of a page, and then it stops. This could be a cache issue. Try clearing your cache. Please check your browsers help to find out how to clear cache.</p><br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E69' class='howtos'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How do I get my pet out and what can it do? </h3><div class='answer'>If you click on your character you will open the player card then click on the yellow star and choose your pet.<p>Your pet will follow you around garden party.</p><p>
+If you are a VIG Member (Very Important Gardener) your pet is a COOL pet that digs, sleeps and eats too.</p><p>
+Remember to take your pet out of the kennel so you can take them for a walk or you will see him in your inventory greyed out.
+</p><br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E42' class='membership'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>Why is my credit card statement showing an extra fee for my GardenParty membership?</h3><div class='answer'>If you are receiving an extra fee for your GardenParty membership, it is likely that this fee is an International Transaction Fee. Recently, Visa International began adding an International Transaction Fee to cross-border transactions worldwide. GardenParty is located in London, UK so this may be the reason for this fee. Please note that none of this fee reaches GardenParty. Please contact your credit card provider for more details.<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E52' class='technical'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>I am asked to clear my Cache?</h3><div class='answer'>Please check with your browser help for how to clear Cache as each browser has its own system.<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E57' class='technical'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>Some parts of the game are not appearing on my screen?</h3><div class='answer'>There are two main reasons why this could be happening:
+<p><P>
+1. Reason 1 - Screen Resolution
+You might not have enough screen resolution to show these parts of the game. Its easy to adjust your screen resolution.
+</p><p>
+If you are using PC<br>
+If you are using a Mac
+</p><p>
+2. Reason 2 - Flash Player Version
+You might not have the right version of Adobe Flash Player.
+</p><p>
+Reason #1:
+</p><p>
+If you are using a PC:
+</p><p>
+1. Log out of GardenParty. Go to the desktop of your computer.
+</p><p>
+2. Click on the right button on your mouse. A box will pop up. Click on Properties.
+</p><p>
+3. Another box will pop up. Look at the tabs running across the top. Click on Settings.
+</p><p>
+4. You will see a little box titled Screen Resolution. In this box is a bar with an arrow on it. Use your mouse to drag the bar to the right until the screen resolution reads 1024 by 768 pixels or higher.
+</p><p>
+5. Click OK.
+</p><p>
+6. Log back on to GardenParty and try playing the game again.
+</p><p>
+If you are using a Mac:
+</p><p>
+1. Log out of GardenParty.
+</p><p>
+2. Click on the blue apple icon on the top left of your screen. A menu will appear. Click on System Preferences.
+</p><p>
+3. Find the icon that looks like a computer monitor. It will say Display underneath. Click on this icon.
+</p><p>
+ 4. A box will pop up. Inside this box you will see the word Resolutions. Make sure that the resolution highlighted is 1024 x 768 or higher. If it is not, use your mouse to highlight 1024 x 768.
+</p><p>
+5. Click on the red button on the top of the box to close the box.
+</p><p>
+6. Log back on to GardenParty and try playing the game again.
+</p><p>
+Reason #2:
+</p><p>
+You might not have the right version of Adobe Flash Player to run the game properly.  You will need to download a new flash player. There are a few ways to do this;
+</p><p>
+1. Try to play a game on GardenParty. You may get a message that says you need to download the newest version of Flash Player. Dont ignore it. Click OK to start and follow the steps you are given.
+</p><p>
+2. Visit Flash Player Download Center to update Flash Player. Follow the instructions on the Adobe website.</p><br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E66' class='howtos'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How do I make juice for my friends and I to have in my treehouse?</h3><div class='answer'>The kitchen and juice seeds you need to make juice are VIG Member exclusive seeds.<p>
+Make juice for you and your friends to drink in your treehouse:
+</p><ol>
+1. Buy a fruit seed and a kitchen seed in Alf&apos;s shop. NOTE: You may need to buy several kitchen seeds to get a juicer machine.<br>
+2. Plant and water your seeds<br>
+3. Collect the juice and juicer when they have grown<br>
+4. Place the juicer machine in your treehouse<br>
+5. Click on your storage box and then choose the juice box picture<br>
+6. Then click the green tick saying you refilled your juicer<br>
+7. Click on the juicer machine to make the juice<br>
+8. Finally click on the characters you want them to drink juice.
+</ol>
+<p></p><br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E46' class='membership'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How do I change my membership package from a monthly recurring membership to a six or twelve month membership?</h3><div class='answer'>To change your membership package, simply cancel your recurring monthly membership and purchase the new membership package of your choice. Any remaining time from your monthly recurring membership will stack onto your new membership.<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E48' class='membership'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>Will my membership automatically renew?</h3><div class='answer'>The only time a membership will automatically renew is when you choose the monthly membership option, and then select the "Credit Card" method of payment from the list of payment methods.  This membership will automatically renew to ensure uninterrupted service.  You can cancel this membership at anytime.<p>
+Six and 12 month memberships do not automatically renew, regardless of payment method.</p><br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E59' class='technical'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>I cannot connect to the server?</h3><div class='answer'>1. This might be a problem on GardenPartys end. The server might be offline so that Garden Party can update or work on the website. If you can get to the Garden Party Community section, click on <a href="blog/index.html">blog</a> You can find important news there about what is happening on the site.<p></p><p>
+2. Check to make sure you are using the latest version of Adobe Flash Player. Your flash player is the part of your computer that lets you play GardenParty. You might need to install the newest version. The best way to do that is to go to the Flash Player Download Center.
+</p><p>
+3. You might need to clear out your cache. Please go to I am asked to clear my web browser cache to find out how to do this. It is simple to do, so you should try it and see if it helps.
+</p><p>
+4. If none of these things work, you should call your Internet Service Provider (ISP). That is the company that you pay to connect to the Internet. They might be using a firewall that is blocking the ports that lead to Garden Party. When you call them, tell them to open up these ports for TCP traffic, inbound and outbound: 3724, 6112, 6113, and 9875.
+</p><p>
+5. Your computer might have a firewall built into it. Programs such as Window XP, Vista, and Mac OSX have a firewall that might prevent you from logging on to GardenParty. Talk to a parent about how to change the settings on your firewall.</p><br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E71' class='howtos'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>Why can&apos;t  I log in?</h3><div class='answer'>There are several possible reasons:
+<p></p><ol>
+1. Check that your USERNAME and PASSWORD are correct<br>
+2. You need to empty your Web browser&apos;s cache and cookies. You may need an adult to help you with this.<br>
+3. The game may be offline for a few minutes for maintenance.<p> Please try to log in again in a few minutes.
+If you still can&apos;t log on please contact us.
+</p></ol>
+<p></p><br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E70' class='howtos'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How can I get a spacesuit?</h3><div class='answer'>The Spacesuit is one of our exclusive VIG Members items which can be bought in Alf\'s shop in Buzz Market.<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E56' class='technical'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>The game is running slowly?</h3><div class='answer'>There are a few different reasons why your gardener might seem to be moving around Garden Party in slow motion. Here are a few things you can try to speed things up a bit:
+<P><P>
+1. Make sure you are not running any other programs while you are on Garden Party. If you were visiting another website first, make sure you exit out of it. Do not try to play GardenParty while you are downloading music or video content from another site. This will slow things down a lot!
+<P>
+2. Sometimes things run slowly when the server is very busy. For example, Friday afternoon is a popular time to play Garden Party. You might find that the game runs slowly then. Log in again, and this time try clicking on a server that is not quite as full of gardeners as the others.
+<P>
+3. Sometimes a computer has a bad connection to a server. When you are asked to choose a server on GardenParty, try clicking on a different server. You might get a better connection.
+<P>
+4.You might be playing from a slow computer. There is not much you can do about that except to play on a different computer. You might also have a slow Internet connection. Please read My connection is slow! to find out more about this issue.<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E49' class='membership'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How do I renew my membership?</h3><div class='answer'>To renew your membership, please visit <a href="login.html">www.gardenpartyworld.com/account.php</a>, and purchase the membership package of your choice for your account.  As long as you use the same gardener name, the gardener will not lose any of its items.  The gardener account will be exactly as it was before your membership expired.<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E67' class='howtos'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How do I invite friends to a party in my tree house?</h3><div class='answer'>To invite friends to your tree house party:<p>
+</p><ol>
+1. Click on the button that looks like a card with balloons in your tree house.<br>
+2. A pop up will appear with all the names of your friends.<br>
+3. Click the boxes next to the friend&apos;s name you want to invite or click tick all to invite all of them.<br>
+4. Click invite to send out the invitations.
+</ol><p></p><br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E21' class='howtos'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>Why can&#8217;t  I chat?</h3><div class='answer'>When you registered with us you may have chosen the NO CHAT option. Please ask your parents permission to change your chat to the CHAT option.<p>If they agree visit the following link and select chat in the preferences section: 
+<a href="login.html" account.php="">Account.</a></p><br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E73' class='howtos'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How do I get rid of plants in my garden?</h3><div class='answer'>If your Garden is full of plants that don&apos;t want or need anymore, you can throw them away by dragging and dropping a plant over the compost box:<p>
+</p><ol>
+1. Click on the move tool (looks like arrows crossing)<br>
+2. Click on the plant you would like to throw away<br>
+3. Drag the plant into the box with the word "Compost" this will give you some orbs.<p>
+If you have a lawn nibbler and do not want throw it away please make sure you do not throw the lawn nibbler plant away as that is where they live.
+</p></ol><p></p><br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E63' class='technical'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>I am not sure what kind of computer I should be using?</h3><div class='answer'>If you use a PC, it should have:
+<p></p><p>
+Processor: Pentium III
+Speed: 500MHz
+Modem Speed: 56K modem or better
+Operating System: Windows 98, NT, 2000, ME, XP, or Vista
+Web Browser: Internet Explorer 6, Netscape 7.2, or Firefox 1
+Flash Player: Adobe Flash Player 9
+</p><p>
+Every type of PC is different, so you may have to ask an adult to help you check the settings. If you use WinXP you can right-click on "My Computer" on the top of your screen. Then click on "Properties" to get most of the information.
+</p><p>
+If you use a Mac, it should have:
+</p><p>
+Processor: PowerPC G3, G4, G5, or Intel core
+Modem speed: 56K or better
+Memory: 256MB RAM
+Operating System: Mac OS X 10.3
+Web Browser: Firefox 1.0.3 or better, Safari 2.0.4
+Flash Player: Adobe Flash Player 9
+To check your settings on a Mac, click the blue apple on top of your screen. Then click on "About This Mac" to get most of the information. </p><br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E68' class='howtos'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How do I change my password?</h3><div class='answer'>To change your password  all you need to do is go to the following link:
+<a href="login.html">Account</a>
+<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E50' class='membership'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How soon will the cancellation take effect?</h3><div class='answer'>When you cancel your membership, it will automatically expire at the end of the 30 days you have purchased. Cancellations can be made at any time during your billing period. You will not lose any membership time by canceling early.<p>
+For example, if you purchase a membership on the 5th day of a month, and then cancel your membership, (immediately or otherwise) you will be charged one time only, and your membership will automatically expire on the 4th day of the following month.</p><br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E58' class='technical'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>My connection is slow?</h3><div class='answer'>There are two main reasons why it might take a long time for you to connect to the Internet:
+<p></p><p>
+* Reason #1: Connection to the Internet<br>
+* Reason #2: Things that slow down your connection
+</p><p>
+Reason #1:
+</p><p>
+The method you use to connect to the Internet may be a slow one. There are three main ways to connect to the Internet from a home computer: dial-up, cable, and DSL. If you have a dial-up connection, you connect to the Internet with a telephone line. This is the slowest way of connecting. You might always have a slow connection if you connect to GardenParty using dial-up. But there are a few things you can do to make sure you get the fastest connection possible:
+</p><p>
+1. Use the fastest modem you can. You will need a modem that sends and receives information at a speed of 56K per second. A modem with a speed of 2MB per second is even better.
+</p><p>
+2. Make sure there are no problems on your telephone line. An old phone line can pick up stray signals from other phone lines. This will interfere with your connection. Your parent or guardian might want to give your telephone service provider a call. They can tell you if there is a problem.
+</p><p>
+Reason #2:
+</p><p>
+Your computer might not be healthy. These things might all be slowing down your connection:
+</p><p>
+1. Make sure you are not running any other programs while you are on GardenParty. If you were visiting another website first, make sure you exit out of it. Do not try to play GardenParty while you are downloading music or video content from another site. This can really slow down your ability to connect to the Internet.
+</p><p>
+2. You might have more programs on your computer than your computer can handle. Even if all the programs are not running, they can slow things down. Talk to an adult in your home about deleting programs you never use to give your hard drive more space.
+</p><p>
+3. Your computer might not have enough memory.
+</p><p>
+4. Your computer might be infected by spyware. There are programs you can use that will check for spyware on your computer and clean it out for you.
+</p><p>
+5. Your computer might be infected by a virus. There are programs you can use that will check for viruses on your computer and get rid of them for you.</p><br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E62' class='technical'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>I lost my connection?</h3><div class='answer'>There are many reasons why you might lose your Internet connection. You might reconnect once and then not have a problem again. But if it keeps happening, there are a few things you can try to help solve the problem:<p></p><p>
+1. This might be a problem on Garden Party&apos;s end, not yours.  The server might be offline so that Garden Party can update or work on the website. If you can get to the Garden Party home page, click on "Blog". You can find important news there about what is happening on the site.
+</p><p>
+2. Garden Party might be very busy. Any time a new items are added or a party is going on, lots of people log on at the same time. Friday afternoons are very busy, too. Try playing at a different time of day when things are not as busy.
+</p><p>
+3. Try logging on to a different Garden Party server. You might find a server that is not as busy as the one you were on before.
+</p><p>
+4. You might be playing from a slow computer. Try playing from a faster computer, if you can. Or read My connection is slow? to learn some ways you might be able to make your computer run faster.
+</p><p>
+5. If you have a wireless connection to the Internet, check to see that you have a "Very Good" or "Excellent" connection. A poor wireless connection will cause you to lose connection.
+</p><p>
+6. If you are playing Garden Party on a laptop, do not close the screen without logging out. This will cause you to lose your connection.
+</p><p>
+7. If you are using America Online, make sure you have the latest version of AOL. Your computer might have a firewall built into it. Operating systems such as Windows XP, Vista, and Mac OS X have a firewall that might prevent you from logging on to GardenParty. Talk to a parent about how to change the settings on your firewall.
+</p><p>
+8. If none of these things work, you should call your Internet Service Provider (ISP). That is the company that you pay to connect to the Internet. They might be using a firewall that is blocking the ports that lead to GardenParty. When you call them, tell them to open up these ports for TCP traffic, inbound and outbound: 3724, 6112, 6113, and 9875. (Do not worry if this sounds strange to you... your ISP will know what you mean!)</p><br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E39' class='membership'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>Will my payment information be secure?</h3><div class='answer'>When you make a purchase on our site, your information is sent directly to your financial institution for verification. None of your financial information reaches our servers. Our secure certificate uses utilises 128 bit SSL encryption, the same high standard as Internet banking, to process card transactions from our website to ensure payment security.<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E60' class='technical'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>I need to know how fast my connection should be?</h3><div class='answer'>Garden Party is designed to work with a 56K modem or higher. Most computers with a dial-up Internet connection have a 56K modem. This will work, but you may find that it takes a long time to load things or connect.
+<p></p><p>
+These Internet connections are faster:
+</p><p>
+1. Use a modem with a speed of 2MB per second with your dial-up connection.
+</p><p>
+2. Use a computer with a DSL connection.
+</p><p>
+3. Use a computer with a cable connection.
+</p><p>
+4. Use a computer with a fiber-optic connection.</p><br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E54' class='technical'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>Remember me does not work?</h3><div class='answer'>This happens when your flash player doesnt have enough room in it to save information from GardenParty. You can change your settings so that your flash player will have enough room to remember your gardener from now on. Just follow these simple steps.
+<p><p>
+*If you have a PC<BR>
+*If you have a Mac
+<p>
+If you have a PC:
+<p>
+1. This change can be made on the GardenParty homepage. Go to the GardenParty homepage.
+<p>
+2. Right-click your mouse on the words GardenParty at the top of the page. A box will pop up. Click on the word Settings.
+<p>
+3. A new box will pop up. On the bottom of this box you will see an icon that looks like a file folder. Click on the file folder icon.
+<p>
+4. You will see a question: How much information can gardenpartyworld.com store on your computer? Underneath the question, you will see a bar. Use your mouse to move the arrow on the bar to the right. Move the bar until the number on the right reads 10 KB or more. Thats about the same memory you need to view a medium-sized thumbnail photo.
+<p>
+5. Now you should have enough storage for the computer to remember your gardener each time you log in. Log in now, and click the box next to Remember Me. The next time you log in, you will see a picture of your gardener on the screen on the log in page.
+<p>
+If you have a Mac:
+<p>
+1. This change can be made on the GardenParty homepage. Go to the GardenParty homepage.
+<p>
+2. Hold down the Control button on your keyboard and click your mouse on the words GardenParty at the top of the page. A box will pop up. Click on the word Settings.
+<p>
+3. A new box will pop up. On the bottom of this box you will see an icon that looks like a file folder. Click on the file folder icon.
+<p>
+4. You will see a question: How much information can gardenpartyworld.com store on your computer? Underneath the question, you will see a bar. Use your mouse to move the arrow on the bar to the right. Move the bar until the number on the right of the bar reads 10 KB or more. Thats about the same amount of memory you need to view a medium-sized thumbnail photo.
+<p>
+5. Now you should have enough storage for the computer to remember your garden each time you log in. Log in now, and click the box next to Remember Me. The next time you log in, you will see a picture of your gardener on the screen on the log in page.
+</p><br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E40' class='howtos'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How can I fly?</h3><div class='answer'>First make sure you have a bee costume then click in the sky and you will turn into a bee. Then click on the ground when you want to change back into your character.<p>
+</p>
+How do I remove a friend from my friendlist?
+<ol>
+1. Click on your friendlist to open it, the little green book button with the yellow smiley<br>
+2. Click on the name of the friend you wish to block<br>
+3. Click on the remove button<br>
+</ol>
+If you change your mind you can always click on the friend you wish to add to open up their player card and then click on the plus sign.
+<p></p><br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E44' class='membership'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How do I change method of payment?</h3><div class='answer'>To change your monthly membership fees to a new credit card, simply cancel your current membership and purchase a new membership using your updated information. As long as you use the same gardener name, none of your items will be lost and any remaining membership time on your original membership will stack onto your new membership.<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E64' class='technical'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>Glossary of Technical Terms</h3><div class='answer'>Cache
+<p></p><p>
+When you visit a web page, your web browser will store the page on your computer in something called a cache. If you visit the same page more than once, your browser will go to the version saved in the cache to save time. That is a good thing, but it might also mean that you are seeing an older version of the web page. You need to clear out your cache to get rid of the older version.
+</p><p>
+Internet Service Provider (ISP)
+</p><p>
+The company that provides access from your home computer to the Internet. An ISP usually charges you a fee every month.
+</p><p>
+Firewall
+</p><p>
+A set of programs that is designed to keep unwanted or unsafe information from getting to your computer through an Internet connection. It is like a locked door that blocks intruders.
+</p><p>
+Flash Player
+</p><p>
+A flash player is a computer program that lets you listen to music and sound and watch video and animation on your computer. When you connect to an Internet site that uses music or graphics, your flash player will help you interact with that site.
+</p><p>
+Modem
+</p><p>
+A device that takes the signal from your computer and transforms it so it can be sent over a telephone line.
+</p><p>
+Pixel
+</p><p>
+Every picture on you see on a computer screen is actually made up of tiny little squares. Each of these squares is called a pixel.
+</p><p>
+Port
+</p><p>
+Your computer has many ports. When information arrives at your computer from the Internet, one of the ports will receive that information.
+</p><p>
+Router
+</p><p>
+A router is kind of like a traffic officer. When information from a computer reaches a router, the router decides which path on the Internet that information will travel.
+</p><p>
+Screen Resolution
+</p><p>
+A measurement that tells you how detailed an image on a computer is displayed. The measurement shows how many pixels are in an image. The more pixels you have, the more detailed your image will be.
+</p><p>
+Server
+</p><p>
+A server is a system of computers that delivers information and programs to other computers that are connected to it over the Internet. To play GardenParty, you have to connect to one of GardenPartys servers.
+</p><p>
+Spyware
+</p><p>
+A company can download a spyware program without you even knowing about it. The program monitors your activity on the Internet. It can interfere when you are trying to make an Internet connection or log on to a website.
+</p><p>
+Virus
+</p><p>
+A dangerous computer program that can harm the software running on your computer. You can download a virus off of the Internet without knowing it.
+</p><p>
+Web Browser
+</p><p>
+When you log on to the Internet, you use a web browser to help you visit different sites. The name of your browser should be on the icon that you click on when you connect to the Internet. It will also appear at the top of your screen when you are connected.</p><br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E53' class='technical'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>I have cleared my cache, but the same error message is still there!</h3><div class='answer'>If you have followed the steps in your brower help, your cache should be clear. If you are still getting the same message, there are a few things you can try.<p></p><p>
+1. Make sure you exit your web browser and open it up again before you try logging onto GardenParty.
+</p><p>
+2. Turn your computer off. Turn it on again. Then try logging onto GardenParty.
+</p><p>
+3. If none of this works, you might be having trouble with your flash player. Your flash player is the part of your computer that lets you play GardenParty. You might need to re-install it. The best way to do that is to go to the <a href="http://get.adobe.com/flashplayer/otherversions/">Adobe Flash Player Download Center</a>.</p><br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E51' class='membership'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How soon will the cancellation take effect?</h3><div class='answer'>When you cancel your membership, it will automatically expire at the end of the 30 days you have purchased. Cancellations can be made at any time during your billing period. You will not lose any membership time by canceling early.<p>
+For example, if you purchase a membership on the 5th day of a month, and then cancel your membership, (immediately or otherwise) you will be charged one time only, and your membership will automatically expire on the 4th day of the following month.<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E6' class='howtos'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>How can I be a VIG Member?</h3><div class='answer'>If you would like to become a VIG Member (Very Important Gardener) please ask your parent/guardian&#8217;s permission and help. Then click on the golden button with the M in the game or click on the following link: <a href="signup.html">SIGN UP</a><br>
+The username and password we ask when you want to become a VIG Member is your player name and the password you use to log into the game.
+<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E74' class='technical'><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'>Flash Crash</h3><div class='answer'>Im using Firefox 3.6.6 on a PC with Windows 7. The solution is to update Firefox to the next version, which will be released soon. as of 16/7/10<br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E89' class=''><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'></h3><div class='answer'> <br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E93' class=''><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'></h3><div class='answer'> <br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E94' class=''><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'></h3><div class='answer'> <br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E95' class=''><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'></h3><div class='answer'> <br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E96' class=''><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'></h3><div class='answer'> <br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E97' class=''><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'></h3><div class='answer'> <br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E98' class=''><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'></h3><div class='answer'> <br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E99' class=''><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'></h3><div class='answer'> <br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E100' class=''><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'></h3><div class='answer'> <br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E101' class=''><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'></h3><div class='answer'> <br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E102' class=''><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'></h3><div class='answer'> <br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E75' class=''><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'></h3><div class='answer'> <br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E76' class=''><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'></h3><div class='answer'> <br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E77' class=''><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'></h3><div class='answer'> <br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E78' class=''><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'></h3><div class='answer'> <br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E79' class=''><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'></h3><div class='answer'> <br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E80' class=''><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'></h3><div class='answer'> <br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E81' class=''><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'></h3><div class='answer'> <br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E82' class=''><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'></h3><div class='answer'> <br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E83' class=''><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'></h3><div class='answer'> <br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E84' class=''><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'></h3><div class='answer'> <br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E85' class=''><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'></h3><div class='answer'> <br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E86' class=''><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'></h3><div class='answer'> <br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E87' class=''><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'></h3><div class='answer'> <br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E88' class=''><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'></h3><div class='answer'> <br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E90' class=''><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'></h3><div class='answer'> <br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E91' class=''><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'></h3><div class='answer'> <br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div><div id='E92' class=''><h3 class='question subheading' onmousedown='return false' onclick='return false' ondblclick='return false' onmouseup='Expand(this);return false'></h3><div class='answer'> <br/><img class='useful' onmouseup='Useful(this);' src='assets/images/useful.gif' alt='' /></div></div>
+	<div id="submitQuestion">
+	<h3>
+		<br/>Can't find what you're looking for? <a href='contact.html'>Send us an email!</a>
+	</h3>
+	</div>
+
+	</div>
+
+					</div>
+			</center>
+		</td>
+	</tr>
+	<tr>
+		<td style="width: 1px;"></td>	
+		<td><img src="assets/images/home/php_helpframe_btm.png" alt='' /></td>
+	</tr>
+</table>
+
+
+</div>
+
+<div id="tutorial">
+<table width="530" border="0" cellspacing="0" cellpadding="0" align="center">
+	<tr>
+		<td style="width: 1px;"><img border="0" height="43" src="assets/images/home/spacer1x85.gif" alt='' /></td>
+		<td class="innerframe2Header">
+			<div class="innerframe2Title"></div>
+		</td>
+	</tr>
+	<tr>
+		<td style="width: 1px;"></td>
+		<td style="background-image: url('assets/images/home/php_helpframe_mid.png'); background-repeat: repeat-none;">
+			<center>
+				<div style="width:480px; text-align:left;">
+
+<div class="heading">How to fly</div>
+
+<p>
+You must buy a bee Seed from Alf in the shop. Plant and grow the seed in your garden. Once the seed has fully grown, click on the item and it will go into your clothes menu. If you place the mouse over the sky, a bee icon will appear. This means you can fly and reach all those things high up in the sky!.
+</p>
+
+<div class="heading">How to play conkers</div>
+<p>
+Find the conkers high up in the trees. You might need to fly if you want to reach it. The conker icon will then appear in your games drop down menu. By clicking on the icon, you will see a conker appear above your head. Wait for someone else to click on it, you will then play against your opponent.  You will then see a moving cursor, do your best to click on the arrow just as the moving cursor moves past. The closer to the centre, the better.
+</p>
+
+<div class="heading">How to chat with other players</div>
+<p>
+With standard chat, you can simply begin typing whilst playing, then press enter and a speech bubble will appear above your head.  With pre-scripted chat you have to click the speech bubble icon at the top of the page (next to the typing box in the centre) and a list of greetings and phrases will be displayed. Click the most appropriate one for what you want to say.
+</p>
+
+<div class="heading">Orbs and how to get them</div>
+<p>
+Orbs are the currency used within GardenParty. You can use your orbs to buy seeds to grow in your garden, and pets to look after. Orbs are earned by taking part in lots of activities and games. The more you take part in, the more orbs you will earn!
+</p>
+
+<div class="heading">Pets</div>
+<p>
+Well firstly, pets require lots of looking after and nurturing, so you must be sure you are ready to look after one. Once you are sure, you have to earn lots of orbs in order to buy a pet in the shop.
+</p>
+
+<div class="heading">Getting on the High Score table</div>
+<p>
+It's a mixture of luck, speed and keeping a steady hand! Depending on the activity, you have to use the skills and experience you have gained in GardenParty to the best of your ability to get the highest score.
+</p>
+<p>
+Fishing require swift, fast motions. The space mission requires forward thinking in order to avoid the obstacles but gain as many orbs as possible. The other score boards can be easier to get on to as they simply require dedication from the best Gardeners!
+</p>
+				</div>
+			</center>
+		</td>
+	</tr>
+	<tr>
+		<td style="width: 1px;"></td>	
+		<td><img src="assets/images/home/php_helpframe_btm.png" alt='' /></td>
+	</tr>
+</table>
+
+</div>
+
+
+</div>
+
+
+
+<img src='assets/images/home/spacer1x1.gif' width="120" height="1" alt='' />
+
+
+			<div id="footerHtml"></div>
+</td></tr></table>
+</body>
+</html>
+
+<script type="text/javascript">
+	$.preloadImages('/images/home/php_membership2_buybutton2.png');
+	
+	initSlideDownMenu();
+	
+	var s = window.location+'';
+	s = s.substr(s.indexOf('=')+1);
+	if(s == window.location+'')
+	{	s = 'welcome';	}
+	ShowIssue(s);
+	showSubMenu(false,document.getElementById('mainMenuItem1'));
+
+	showTutorial();
+</script>	
