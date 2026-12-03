@@ -1,0 +1,175 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+	<title>Garden Party - Grow Your Own Fun!</title>
+	<meta name="MSSmartTagsPreventParsing" content="TRUE" />
+	<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+
+	<link rel="stylesheet" href="site-assets/inc/css/main.css" type="text/css" media="screen" />
+	<script type="text/javascript" src="site-assets/inc/js/jquery-1.4.2.js"></script>
+	<script type="text/javascript" src="site-assets/inc/gpi.js"></script>
+
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	
+			<meta name="keywords" content="GardenParty, Garden Party, Garden Party World, virtual world, parents, contact,kids, friendly, interactive, activities, social networking, garden, party, virtual, world, online games for children, online games for kids, kids online, games for girls, games for boys, gardening, garden, kids website, website for kids, website for children, mmo, simulation game, mmorpg, online game, free, free to play" />
+		
+	<meta name="description" content="Garden Party is a magical virtual world where children can make friends, play games, grow items from seeds, trade, sell or gift and chat in a fun, friendly and safe social environment!"/>
+	<link rel="SHORTCUT ICON" href="site-assets/favicon.ico" type="image/x-icon" />
+	<link rel="meta" href="http://www.gardenpartyworld.com/labels.rdf" type="application/rdf+xml" title="ICRA labels" />
+
+
+	<script type="text/javascript">
+		var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+		document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+	</script>
+	<script type="text/javascript">
+		var pageTracker=_gat._getTracker("UA-6273242-1");pageTracker._trackPageview();
+	</script>
+
+		
+	<script type="text/javascript">
+		//<![CDATA[
+		function start() {
+			if (window.self == window.top) {
+				window.document.body.style.backgroundColor='#84B154';
+				window.document.body.style.backgroundRepeat='no-repeat';
+				window.document.body.style.backgroundPosition='center top';
+				window.document.body.style.backgroundImage="url('site-assets/images/home/GP_home_background4.jpg')";	
+				window.document.body.style.marginTop="110px";	
+				$("#footerHtml").html('<center><a href="index.html"><img border="0" src="site-assets/images/home/gp_home_bottun1.png"  onmouseover="swapImage(this, \'/images/home/gp_home_bottun2.png\')" onmouseout="swapImage(this, \'/images/home/gp_home_bottun1.png\')" /></a></center>');
+			}
+			else {
+				//alert('I am in frame');
+			}	
+		}
+		//]]>
+	</script>
+		
+<!--[if lte IE 6]>
+<script type="text/javascript">
+function correctPNG() // correctly handle PNG transparency in Win IE 5.5 & 6.
+{  
+   var arVersion = navigator.appVersion.split("MSIE")
+   var version = parseFloat(arVersion[1])
+   if ((version >= 5.5) && (document.body.filters)) 
+   {
+      for(var i=0; i<document.images.length; i++)
+      {
+         var img = document.images[i]
+		 
+         var imgName = img.src.toUpperCase()
+         if (imgName.substring(imgName.length-3, imgName.length) == "PNG")
+         {
+            var imgID = (img.id) ? "id='" + img.id + "' " : ""
+            var imgClass = (img.className) ? "class='" + img.className + "' " : ""
+            var imgTitle = (img.title) ? "title='" + img.title + "' " : "title='" + img.alt + "' "
+            var imgStyle = "display:inline-block;" + img.style.cssText 
+            if (img.align == "left") imgStyle = "float:left;" + imgStyle
+            if (img.align == "right") imgStyle = "float:right;" + imgStyle
+            if (img.parentElement.href) imgStyle = "cursor:hand;" + imgStyle
+            var strNewHTML = "<span " + imgID + imgClass + imgTitle
+            + " style=\"" + "width:" + img.width + "px; height:" + img.height + "px;" + imgStyle + ";"
+            + "filter:progid:DXImageTransform.Microsoft.AlphaImageLoader"
+            + "(src=\'" + img.src + "\', sizingMethod='scale');\"></span>" 
+            img.outerHTML = strNewHTML
+            i = i-1
+         }
+      }
+   } 
+  
+	function adjustBackgroundImage(index) {
+	    var backgroundImage = $(this).css('background-image');
+		if (backgroundImage != 'none' && backgroundImage.substring(backgroundImage.length - 5, backgroundImage.length - 2) == 'png')
+		{
+			backgroundImage = backgroundImage.substring(5, backgroundImage.length - 6);
+				//alert(backgroundImage); 
+			$(this).css('background-image', 'url("' + backgroundImage + '.gif")');
+			//alert('url("' + backgroundImage + '.gif")');
+			//$(this).css('background-image', 'none');
+			//$(this).css('filter', 'progid:DXImageTransform.Microsoft.AlphaImageLoader(src="' + backgroundImage + '", sizingMethod="scale")');
+		}
+	  }  
+	$('td').each(adjustBackgroundImage);
+	$('div').each(adjustBackgroundImage); 
+	
+	function adjustSubmitButton(index) {  
+		if ($(this).attr('type') == 'image') {
+			var img = $(this).attr('src'); 
+			if (img.substring(img.length-4, img.length) == '.png')
+			{ 
+				var imgGif = img.substring(1, img.length-4) + '.gif';
+				$(this).attr('src', imgGif);
+			}
+		}
+	}
+	
+	$('input').each(adjustSubmitButton);
+	
+	$("#lightwindow_container").css("background-image", "url('site-assets/images/home/popup_background.gif')");
+}
+window.attachEvent("onload", correctPNG);
+</script>
+<![endif]-->
+
+	
+
+</head>
+<body onload="start();">
+
+	<center>
+		<div style="width: 660px; ">	
+<table width="660" border="0" cellspacing="0" cellpadding="0" align="center">
+	<tr>
+		<td style="width: 1px;"><img border="0" src="site-assets/images/home/spacer1x85.gif" alt='' /></td>
+		<td class="innerframeHeader">
+			<div class="innerframeTitle"></div>
+		</td>
+	</tr>
+	<tr>
+		<td style="width: 1px;"></td>
+		<td style="background-image: url('site-assets/images/home/php_innerframe_mid.png'); background-repeat: repeat-none;">
+			<center>
+				<div style="width:540px; text-align:left;">
+
+<center><form enctype="application/x-www-form-urlencoded" action="contact.html" method="post"><table class="contactForm">
+<tr><td id="subject-label"><label for="subject" class="optional">Subject</label></td>
+<td class="element">
+<select name="subject" id="subject">
+    <option value="0" label="General">General</option>
+    <option value="1" label="Support">Support</option>
+    <option value="2" label="Privacy">Privacy</option>
+</select></td></tr>
+<tr><td id="username-label"><label for="username" class="optional">Username</label></td>
+<td class="element">
+<input type="text" name="username" id="username" value=""></td></tr>
+<tr><td id="email-label"><label for="email" class="required">Your Email</label></td>
+<td class="element">
+<input type="text" name="email" id="email" value=""></td></tr>
+<tr><td id="message-label"><label for="message" class="required">Message</label></td>
+<td class="element">
+<textarea name="message" id="message" rows="24" cols="80"></textarea></td></tr>
+<tr><td></td><td class="element">
+<input type="image" name="submit" id="submitButton" src="site-assets/images/home/php_contact_send1.png" type="submit" alt="Send enquiry"></td></tr></table></form></center>
+				</div>
+			</center>
+		</td>
+	</tr>
+	<tr>
+		<td style="width: 1px;"></td>	
+		<td><img src="site-assets/images/home/php_innerframe_btm.png" alt='' /></td>
+	</tr>
+</table>
+
+
+
+			<div id="footerHtml"></div>
+</td></tr></table>
+</body>
+</html>
+<script type="text/javascript">
+//<![CDATA[
+	$("#submitButton").mouseover(function () {swapImage(this, 'site-assets/images/home/php_contact_send2.png')});
+	$("#submitButton").mouseout(function () {swapImage(this, 'site-assets/images/home/php_contact_send1.png')});
+	$.preloadImages('/images/home/php_contact_send2.png');
+	//]]>	
+</script>

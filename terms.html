@@ -1,0 +1,204 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">
+<head>
+	<title>Garden Party - Grow Your Own Fun!</title>
+	<meta name="MSSmartTagsPreventParsing" content="TRUE" />
+	<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+
+	<link rel="stylesheet" href="site-assets/inc/css/main.css" type="text/css" media="screen" />
+	<script type="text/javascript" src="site-assets/inc/js/jquery-1.4.2.js"></script>
+	<script type="text/javascript" src="site-assets/inc/gpi.js"></script>
+
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	
+			<meta name="keywords" content="GardenParty, Garden Party, Garden Party World, virtual world, safe, kids, friendly, moderated, collaborative, community, children, games, gardening game, interactive, activities, fantasy, puzzles, learn, social, social networking, virtual pet,chat, fun, free, garden, party, virtual, world, online games for children, online games for kids, chat with friends, customize, avatar, coloring game, colouring game, furniture, kids online, games for girls, games for boys, gardening, garden, kids website, sharing, virtual, hangout, trade, gift, friends, blog, play, collect, create, paint, website for kids, website for children, fishing game, space game, dancing game, decor game, room decor game, garden decor game, garden decoration game, decoration game, dress up game, mmo, house, simulation game, mmorpg, online game, trading, free, free to play "/>
+		
+	<meta name="description" content="Garden Party is a magical virtual world where children can make friends, play games, grow items from seeds, trade, sell or gift and chat in a fun, friendly and safe social environment!"/>
+	<link rel="SHORTCUT ICON" href="site-assets/favicon.ico" type="image/x-icon" />
+	<link rel="meta" href="http://www.gardenpartyworld.com/labels.rdf" type="application/rdf+xml" title="ICRA labels" />
+
+
+	<script type="text/javascript">
+		var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+		document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+	</script>
+	<script type="text/javascript">
+		var pageTracker=_gat._getTracker("UA-6273242-1");pageTracker._trackPageview();
+	</script>
+
+		
+	<script type="text/javascript">
+		//<![CDATA[
+		function start() {
+			if (window.self == window.top) {
+				window.document.body.style.backgroundColor='#84B154';
+				window.document.body.style.backgroundRepeat='no-repeat';
+				window.document.body.style.backgroundPosition='center top';
+				window.document.body.style.backgroundImage="url('site-assets/images/home/GP_home_background4.jpg')";	
+				window.document.body.style.marginTop="110px";	
+				$("#footerHtml").html('<center><a href="index.html"><img border="0" src="site-assets/images/home/gp_home_bottun1.png"  onmouseover="swapImage(this, \'/images/home/gp_home_bottun2.png\')" onmouseout="swapImage(this, \'/images/home/gp_home_bottun1.png\')" /></a></center>');
+			}
+			else {
+				//alert('I am in frame');
+			}	
+		}
+		//]]>
+	</script>
+		
+<!--[if lte IE 6]>
+<script type="text/javascript">
+function correctPNG() // correctly handle PNG transparency in Win IE 5.5 & 6.
+{  
+   var arVersion = navigator.appVersion.split("MSIE")
+   var version = parseFloat(arVersion[1])
+   if ((version >= 5.5) && (document.body.filters)) 
+   {
+      for(var i=0; i<document.images.length; i++)
+      {
+         var img = document.images[i]
+		 
+         var imgName = img.src.toUpperCase()
+         if (imgName.substring(imgName.length-3, imgName.length) == "PNG")
+         {
+            var imgID = (img.id) ? "id='" + img.id + "' " : ""
+            var imgClass = (img.className) ? "class='" + img.className + "' " : ""
+            var imgTitle = (img.title) ? "title='" + img.title + "' " : "title='" + img.alt + "' "
+            var imgStyle = "display:inline-block;" + img.style.cssText 
+            if (img.align == "left") imgStyle = "float:left;" + imgStyle
+            if (img.align == "right") imgStyle = "float:right;" + imgStyle
+            if (img.parentElement.href) imgStyle = "cursor:hand;" + imgStyle
+            var strNewHTML = "<span " + imgID + imgClass + imgTitle
+            + " style=\"" + "width:" + img.width + "px; height:" + img.height + "px;" + imgStyle + ";"
+            + "filter:progid:DXImageTransform.Microsoft.AlphaImageLoader"
+            + "(src=\'" + img.src + "\', sizingMethod='scale');\"></span>" 
+            img.outerHTML = strNewHTML
+            i = i-1
+         }
+      }
+   } 
+  
+	function adjustBackgroundImage(index) {
+	    var backgroundImage = $(this).css('background-image');
+		if (backgroundImage != 'none' && backgroundImage.substring(backgroundImage.length - 5, backgroundImage.length - 2) == 'png')
+		{
+			backgroundImage = backgroundImage.substring(5, backgroundImage.length - 6);
+				//alert(backgroundImage); 
+			$(this).css('background-image', 'url("' + backgroundImage + '.gif")');
+			//alert('url("' + backgroundImage + '.gif")');
+			//$(this).css('background-image', 'none');
+			//$(this).css('filter', 'progid:DXImageTransform.Microsoft.AlphaImageLoader(src="' + backgroundImage + '", sizingMethod="scale")');
+		}
+	  }  
+	$('td').each(adjustBackgroundImage);
+	$('div').each(adjustBackgroundImage); 
+	
+	function adjustSubmitButton(index) {  
+		if ($(this).attr('type') == 'image') {
+			var img = $(this).attr('src'); 
+			if (img.substring(img.length-4, img.length) == '.png')
+			{ 
+				var imgGif = img.substring(1, img.length-4) + '.gif';
+				$(this).attr('src', imgGif);
+			}
+		}
+	}
+	
+	$('input').each(adjustSubmitButton);
+	
+	$("#lightwindow_container").css("background-image", "url('site-assets/images/home/popup_background.gif')");
+}
+window.attachEvent("onload", correctPNG);
+</script>
+<![endif]-->
+
+	
+
+</head>
+<body onload="start();">
+
+	<center>
+		<div style="width: 660px; ">
+
+	
+
+
+<table width="660" border="0" cellspacing="0" cellpadding="0" align="center">
+	<tr>
+		<td style="width: 1px;"><img border="0" src="site-assets/images/home/spacer1x85.gif" alt='' /></td>
+		<td class="innerframeHeader">
+			<div class="innerframeTitle">Terms and Conditions</div>
+		</td>
+	</tr>
+	<tr>
+		<td style="width: 1px;"></td>
+		<td style="background-image: url('site-assets/images/home/php_innerframe_mid.png'); background-repeat: repeat-none;">
+			<center>
+				<div style="width:540px; text-align:left;">
+
+
+<p><b>We at GPHQ (and Samdelion in particular) would like to thank you in advance for your interest in creating your own Garden Party character.  We want to make sure that everyone knows the rules and looks after their character the right way.  In order to create your own character, you must accept the following terms and conditions.  If you don't understand these terms, you should review them with your parent.  Parents who grant permission for their kids to create a Garden Party character, you also need to adhere to these terms, and make sure that your kids do as well.</b></p>
+
+<div class="heading">About gardenpartyworld.com</div> <p>Gardenpartyworld.com, this website, related Garden Party merchandise and all associated activities (we call all that &ldquo;gardenpartyworld.com&rdquo;) is an online service operated by Asylum Entertainment (Garden Party) Limited, a division of Asylum Entertainment UK limited (we usually call ourselves &ldquo;Asylum Entertainment&rdquo;).</p>
+
+<div class="heading">Follow the Rules, Gardeners!</div>  <p>These terms and conditions (let's call them &ldquo;Terms&rdquo; for short) apply to all and any use of gardenpartyworld.com and all and any postings, emails and other communications made to or using it or any services run by Asylum Entertainment (&ldquo;Submissions&rdquo;).  If you use gardenpartyworld.com, or let your kids use gardenpartyworld.com, you agree to be bound by these Terms.  Parents, you agree that your kids will follow the Terms too.  If you - parents or kids - do not accept these Terms, you should not use gardenpartyworld.com, and should not make any Submissions.  Garden Party Rules (&ldquo;the Rules&rdquo;) are provided before you are able to sign up to create a character.  You read these Rules, which are the succinct guiding principles of behaviour for gardeners.  You must also follow these Rules, to help ensure a safe and positive experience for all on gardenpartyworld.com.  The Rules are a part of these Terms, but they are only a part.</p>
+
+<div class="heading">Who owns the gardenpartyworld.com Stuff</div> <p>Asylum Entertainment owns all materials that appear on this website, including any trademarks, trade names, slogans, logos, designs, graphics, pictures, images, text, content, images or other materials (&ldquo;Garden Party Stuff&rdquo;) including all copyright, trademark, patent, moral rights and other intellectual property rights thereto.  All such rights of Asylum Entertainment are hereby asserted and reserved, and you may not make any unauthorised use of the Garden Party Stuff, including using Garden Party Stuff in a way that is likely to cause confusion among consumers, using Garden Party Stuff in a commercial manner, or otherwise infringing on Asylum Entertainment's rights.</p>
+
+<div class="heading">Using gardenpartyworld.com</div> <p>When you create a gardener account, you understand and agree that the materials are created from content provided to you by Asylum Entertainment, and that Asylum Entertainment continues to own that material.  Asylum Entertainment does not promise that you will always be able to access your account, your gardener or other information on the site.  When you use gardenpartyworld.com, you must follow the Rules, including your Submissions. A link to the Rules is below for your reference.</p> 
+
+<div class="heading">Going Offsite - be careful out there in internet-land.</div>  <p>From time to time, we may provide links to third party websites.  Those links are provided as a service to our users.  We do not sponsor or endorse those third parties, nor do we control their activities.  You should review any website terms and conditions, privacy policies, and other disclosures that those sites provide before interacting with those third parties, or providing them with information about yourself.</p>
+
+<div class="heading">Personal Information</div> <p>From time to time Asylum Entertainment may ask for or you may choose to submit personal information on <a href='index.html'>www.gardenpartyworld.com</a>.  Information you submit will be used as described in our <a href="privacy.html">Privacy Policy</a>.</p>
+
+<div class="heading">Be Careful Gardeners!</div> <p>Asylum Entertainment is engaged in the business of providing an entertainment and information service, and as part of its services may be transmitting, storing, retrieving, hosting, formatting, or translating third party communications, including Submissions.  The views expressed in any Submission are the views of the individual contributors and not those of Asylum Entertainment unless specified otherwise by Asylum Entertainment.  In particular but without limitation to the above Asylum Entertainment are not responsible for and disclaims all liability in respect of any comments, views or remarks expressed in submissions.  Asylum Entertainment gives no warranty and makes no representation as to the accuracy, currency or validity of the information and material contained within the Submissions or <a href='index.html'>www.gardenpartyworld.com</a> and shall not be responsible for any loss or damage as a result of any use of such material.</p>
+
+<div class="heading">Be Responsible</div> <p>You agree to indemnify and hold harmless Asylum Entertainment against all liability it may have in respect of and arising out of your use of Asylum Entertainment Services and your Submissions.</p>
+
+<div class="heading">Liability</div> <p>Asylum Entertainment provides and maintains <a href='index.html'>www.gardenpartyworld.com</a> for personal entertainment, on an &ldquo;as is&rdquo; and &ldquo;as available&rdquo; basis.  Asylum Entertainment gives no warranty in connection with <a href='index.html'>www.gardenpartyworld.com</a>, including that <a href='http://www.moshimonsters.com'>www.moshimonsters.com</a> will work for a particular purpose.  Asylum Entertainment does not promise that the site will always be available, or that it will work perfectly.  To the maximum extent permitted by law, Asylum Entertainment exclude liability for any loss or damage of any kind arising out of your use of <a href='index.html'>www.gardenpartyworld.com</a>, or any information, materials or other items  you obtained from us, including without limitation any direct, indirect, punitive or consequential damages whether or not such arises out of any problem you notify to Asylum Entertainment and Asylum Entertainment has no liability to pay any money by way of compensation.</p>
+
+<div class="heading">Termination</div> <p>Asylum Entertainment shall be entitled to terminate this Agreement and immediately remove, cancel or suspend access to and use of <a href='index.html'>www.gardenpartyworld.com</a> for any reason including if you break the Rules or these Terms, if <a href='index.html'>www.gardenpartyworld.com</a> is bought by another company, or for any other reason.</p>
+
+<div class="heading">Questions?</div>  <p>All questions, comments or enquiries should be directed: </p>
+<ul>
+<li>By email to <a href='mailto:support@gardenpartyworld.com'>support@gardenpartyworld.com</a>; or</li>
+<li>By post to Community Manager, Garden Party World, Asylum Entertainment UK Limited, 132 Upper Street, London N1 1QP.</li>
+</ul>
+
+
+<div class="heading">Unsolicited Information</div>  <p>Please do not send any unsolicited ideas or suggestions relating to products, services, marketing plans, ideas for toys, games or other products, or any other suggestions, notes, ideas, inventions, drawings, designs, models, concepts, techniques or similar material and information.  If we want something from you, we'll ask for it.   Any such confidential or proprietary submissions that we did not specifically request will be destroyed.  Any non-confidential and non-proprietary information which you may send to us will be considered as owned by Asylum Entertainment. </p>
+
+<div class="heading">Linking to <a href='index.html'>www.gardenpartyworld.com</a></div>  <p>Anyone linking to <a href='index.html'>www.gardenpartyworld.com</a> must not imply or suggest affiliation to Garden Party or Asylum Entertainment that do not exist, and the link may not refer to or portray Garden Party or Asylum Entertainment in a false, misleading, derogatory or otherwise offensive manner.</p>
+
+<div class="heading">Notices</div> <p>No representation or warranty is made as to whether <a href='index.html'>www.gardenpartyworld.com</a> complies with the regulatory regime and local laws of any other countries apart from the US and UK.  Any legal matters that arise will be subject to the laws and jurisdictions of the courts of England in the United Kingdom.</p>
+
+<div class="heading">Refunds</div>  <p>If you decide to become a member gardener of Garden Party - great!  Welcome to the party!!  If you decide you wish to cancel your subscription, you can do so at any time during the life of your subscription and it will not automatically renew.  No refunds are payable and your subscription will continue until its termination date.  Once your subscription has ended your member-only inventory items will disappear from your inventory but will be stored in a locker for you.  If you later decide to renew your subscription you will get all your inventory items back!</p>
+
+<div class="heading">Miscellaneous</div>  <p>We have no delivery policy as Garden Party is an entirely online product and no delivery is necessary.  In the event that you are unable to access the game or any area of the <a href='index.html'>www.gardenpartyworld.com</a> website please contact <a href='mailto:support@gardenpartyworld.com'>support@gardenpartyworld.com</a> by email and we will let you know how to access the information you are looking for.  Asylum Entertainment acts as principal on its own account and not as agent for you or any other person.  If Asylum Entertainment does not enforce any provision of this agreement such will not be considered a waiver of any provision or right.  In the event that any part of option be construed as far as possible to reflect the parties' intentions and the remainder terms are subject to the laws of England which shall exclusively govern the interpretation, application and effect of all the above accordance with the laws of England and the parties submit to the exclusive jurisdiction of the courts of England.</p>
+
+<div class="heading">Check Back for Updates</div> <p>Asylum Entertainment may make alterations to these Terms and the Rules from time to time.  These changes shall become effective immediately as soon as they are posted on this site.</p>
+
+<p>&copy; 2010 Asylum Entertainment UK Limited.  Garden Party is a trademark of Asylum Entertainment UK limited.  All rights reserved.  V 2.1 (30032010)</p>
+
+<p>Asylum Entertainment UK Limited is a company registered in England:  Company Number 03548121.  Registered Office Cambridge House, 16 High Street, SAFFRON WALDEN, Essex, CB10 1AX</p>
+
+
+
+				</div>
+			</center>
+		</td>
+	</tr>
+	<tr>
+		<td style="width: 1px;"></td>	
+		<td><img src="site-assets/images/home/php_innerframe_btm.png" alt='' /></td>
+	</tr>
+</table>
+
+
+	
+
+
+
+			<div id="footerHtml"></div>
+</td></tr></table>
+</body>
+</html>

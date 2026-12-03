@@ -1,122 +1,305 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Garden Party World — Recreation</title>
-<style>
- @font-face{font-family:'GardenParty';src:url('assets/fonts/GardenParty.ttf') format('truetype')}
- html,body{margin:0;background:#2c4a1e url('assets/ui/site_bg.jpg') center/cover fixed;font-family:Verdana,sans-serif;overflow:hidden}
- .btn,.hbtn,.pill,.npctag,h1.title,.panel-float h2,#roomname{font-family:'GardenParty',Verdana,sans-serif;letter-spacing:.5px}
- #stage{width:100vw;height:100vh;display:flex;align-items:center;justify-content:center}
- #screen{position:relative;width:min(100vw,177.78vh);aspect-ratio:16/9;background:#000;overflow:hidden;border-radius:10px;user-select:none;border:6px solid #475A30;box-shadow:0 18px 60px rgba(0,0,0,.55)}
- #bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
- #tint{position:absolute;inset:0;pointer-events:none;transition:background 1s}
- .panel{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:rgba(15,35,10,.5);z-index:8}
- .hidden{display:none!important}
- .btn{background:linear-gradient(#8fd14f,#5da32c);border:3px solid #2f6118;border-radius:14px;color:#fff;font-size:clamp(16px,2.4vw,28px);font-weight:bold;padding:12px 44px;cursor:pointer;box-shadow:0 4px 0 #2f6118;text-shadow:1px 2px 2px rgba(0,0,0,.4)}
- .btn.alt{background:linear-gradient(#ffd94d,#f0a92e);border-color:#8a5d10;box-shadow:0 4px 0 #8a5d10;color:#5b3d05;text-shadow:none}
- .btn:hover{filter:brightness(1.1)}
- h1.title{color:#fff;text-shadow:2px 3px 4px #000;font-size:clamp(20px,3.4vw,40px);margin:0}
- #avatar{position:absolute;width:8.5%;transform:translate(-50%,-100%);pointer-events:none;z-index:4;filter:drop-shadow(0 6px 4px rgba(0,0,0,.35))}
- #bubble{position:absolute;z-index:6;background:#fff;border:3px solid #5da32c;border-radius:14px;padding:6px 14px;font-size:clamp(11px,1.5vw,17px);left:50%;top:8%;transform:translateX(-50%);opacity:0;transition:opacity .2s;pointer-events:none}
- #bubble.show{opacity:1}
- .exit{position:absolute;z-index:3;cursor:pointer;border:3px dashed rgba(255,235,150,0);border-radius:12px;display:flex;align-items:flex-end;justify-content:center}
- .exit:hover{border-color:rgba(255,235,150,.9);background:rgba(255,240,170,.15)}
- .exit span{background:rgba(30,60,20,.88);color:#ffe98a;border-radius:10px;padding:3px 10px;font-size:clamp(10px,1.3vw,15px);font-weight:bold;opacity:0}
- .exit:hover span{opacity:1}
- .npc{position:absolute;z-index:3;transform:translate(-50%,-100%);cursor:pointer;text-align:center}
- .npcdot{width:2.2vw;height:2.2vw;min-width:22px;min-height:22px;margin:0 auto;background:radial-gradient(circle at 35% 35%,#ffe98a,#f0a92e);border:3px solid #8a5d10;border-radius:50%}
- .npctag{background:rgba(30,60,20,.88);color:#fff;border-radius:9px;padding:2px 9px;font-size:clamp(10px,1.2vw,14px);font-weight:bold;margin-bottom:3px;white-space:nowrap}
- #topbar{position:absolute;top:8px;left:10px;right:10px;display:flex;justify-content:space-between;z-index:7;pointer-events:none}
- .pill{background:rgba(30,60,20,.88);color:#fff;border:2px solid #8fd14f;border-radius:18px;padding:5px 16px;font-weight:bold;font-size:clamp(11px,1.5vw,17px)}
- #hud{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:center;gap:8px;padding:9px;z-index:7}
- .hbtn{background:rgba(30,60,20,.9);color:#fff;border:2px solid #8fd14f;border-radius:11px;padding:8px 15px;cursor:pointer;font-weight:bold;font-size:clamp(11px,1.4vw,16px)}
- .hbtn:hover{background:rgba(60,110,35,.95)}
- .panel-float{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(680px,88%);max-height:82%;overflow-y:auto;background:#fdf6d8;border:4px solid #5da32c;border-radius:16px;padding:18px;z-index:9;box-shadow:0 12px 40px rgba(0,0,0,.5)}
- .panel-float h2{margin:0 0 10px;color:#2f6118}
- .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:9px}
- .shopitem{background:#fff;border:2px solid #b9d97a;border-radius:11px;padding:10px;cursor:pointer;font-family:inherit;text-align:left}
- .shopitem:hover{border-color:#5da32c;background:#f2ffd2}
- .qrow{background:#fff;border:2px solid #b9d97a;border-radius:10px;padding:9px 12px;margin-bottom:7px;color:#234}
- .x{float:right;background:#c0392b;color:#fff;border:none;border-radius:8px;padding:5px 12px;cursor:pointer;font-weight:bold}
- #toast{position:absolute;left:50%;bottom:12%;transform:translateX(-50%);background:rgba(20,45,12,.94);color:#ffe98a;border:2px solid #8fd14f;border-radius:13px;padding:10px 22px;font-weight:bold;font-size:clamp(12px,1.6vw,18px);opacity:0;transition:opacity .25s;z-index:10;pointer-events:none;text-align:center;max-width:86%}
- #toast.show{opacity:1}
- #plantbar{position:absolute;right:10px;top:52px;z-index:7;display:none}
- #mapov{position:absolute;inset:0;background:rgba(0,0,0,.65);z-index:9;display:flex;align-items:center;justify-content:center;gap:14px}
- #mapov img{max-height:90%;max-width:62%;border:4px solid #8fd14f;border-radius:10px}
- #maprooms{display:flex;flex-direction:column;gap:6px;max-height:90%;overflow-y:auto}
- .charpick{display:flex;gap:3vw;align-items:flex-end}
- .char{cursor:pointer;text-align:center;color:#fff;font-weight:bold}
- .char img{height:25vh}.char:hover img{transform:scale(1.07)}
-</style></head>
-<body>
-<div id="stage"><div id="screen">
- <img id="bg" src="assets/mainmenu.png" alt="">
- <div id="tint"></div>
- <img id="avatar" class="hidden" src="assets/sprites/boy_idle.png" alt="">
- <div id="bubble"></div>
- <div id="exits"></div><div id="npcs"></div>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+	<head>
+		<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>	
+		<title>Garden Party - Grow Your Own Fun!</title>
+		
+		<meta name="keywords" content="GardenParty, Garden Party, Garden Party World, virtual world, safe, kids, friendly, moderated, collaborative, community, children, games, gardening game, interactive, activities, fantasy, puzzles, learn, social, social networking, virtual pet,chat, fun, free, garden, party, virtual, world, online games for children, online games for kids, chat with friends, customize, avatar, coloring game, colouring game, furniture, kids online, games for girls, games for boys, gardening, garden, kids website, sharing, virtual, hangout, trade, gift, friends, blog, play, collect, create, paint, website for kids, website for children, fishing game, space game, dancing game, decor game, room decor game, garden decor game, garden decoration game, decoration game, dress up game, mmo, house, simulation game, mmorpg, online game, trading , free, free to play"/>
+		<meta name="description" content="Garden Party is a magical virtual world where children can make friends, play games, grow items from seeds, trade, sell or gift and chat in a fun, friendly and safe social environment!"/>
+		
+		<link rel="stylesheet" href="site-assets/inc/css/main.css" type="text/css" media="screen" />
+		<link rel="stylesheet" href="site-assets/inc/light/css/css02.css" type="text/css" />
+		<link rel="stylesheet" href="site-assets/inc/light/css/lightwindow.css" type="text/css" media="screen" />
 
- <div id="menu" class="panel" style="background:rgba(15,35,10,.22)">
-   <img src="assets/logo.png" style="width:52%" alt="Garden Party World">
-   <button class="btn" onclick="toServers()">Play</button>
-   <div style="color:#fff;font-size:12px;opacity:.9">A faithful recreation, built only from archived original assets &amp; evidence</div>
- </div>
+		<script type="text/javascript" src="site-assets/inc/light/js/prototype.js"></script>
+		<script type="text/javascript" src="site-assets/inc/light/js/scriptaculous.js?load=effects"></script> 
+		<script type="text/javascript" src="site-assets/inc/light/js/lightwindow.js"></script>
 
- <div id="servers" class="panel hidden">
-   <h1 class="title">SELECT A SERVER!</h1>
-   <button class="btn" onclick="pickServer(false)">Fairlawn</button>
-   <button class="btn" onclick="pickServer(false)">Garden Server</button>
-   <button class="btn alt" onclick="pickServer(true)">SAFE SERVER (chat disabled)</button>
- </div>
-
- <div id="chars" class="panel hidden">
-   <h1 class="title">Choose your character</h1>
-   <div class="charpick">
-     <div class="char" onclick="pickChar('boy_idle.png')"><img src="assets/sprites/boy_idle.png"><div>Boy</div></div>
-     <div class="char" onclick="pickChar('girl_idle.png')"><img src="assets/sprites/girl_idle.png"><div>Girl</div></div>
-     <div class="char" onclick="pickChar('bear_idle.png')"><img src="assets/sprites/bear_idle.png"><div>Bear</div></div>
-   </div>
- </div>
-
- <div id="world" class="hidden">
-   <div id="topbar">
-     <div class="pill">Orbs: <span id="orbs">0</span></div>
-     <div class="pill" id="roomname">Timber Town</div>
-     <div class="pill" id="pepeq">Pepe: 0/16</div>
-   </div>
-   <div id="plantbar"><button class="hbtn" onclick="openInv()">Plant a seed (open inventory)</button></div>
-   <div id="hud">
-     <button class="hbtn" onclick="openMap()">Map</button>
-     <button class="hbtn" onclick="openInv()">Inventory (<span id="invcount">0/200</span>)</button>
-     <button class="hbtn" onclick="openQuests()">Quests</button>
-     <button class="hbtn" id="chatbtn" onclick="openChat()">Chat</button>
-     <button class="hbtn" onclick="toast('Mini-games: play the original BusyBee & Jet Mission SWFs in the archive repo (03_web_live/kongregate) via Ruffle — in-world game rooms come next.')">Games</button>
-   </div>
- </div>
-
- <div id="shop" class="panel-float hidden"><button class="x" onclick="this.parentElement.classList.add('hidden')">X</button>
-   <h2>Alf's Shop — Seeds</h2><div class="grid" id="shopgrid"></div>
-   <div style="margin-top:8px;color:#567">Grow seeds in your Garden. Rare pets hide in Pet Seeds!</div></div>
-
- <div id="inv" class="panel-float hidden"><button class="x" onclick="this.parentElement.classList.add('hidden')">X</button>
-   <h2>Inventory</h2><div class="grid" id="invgrid"></div></div>
-
- <div id="quests" class="panel-float hidden"><button class="x" onclick="this.parentElement.classList.add('hidden')">X</button>
-   <h2>Quests</h2><div id="questlist"></div></div>
-
- <div id="chat" class="panel-float hidden" style="width:min(430px,86%)"><button class="x" onclick="this.parentElement.classList.add('hidden')">X</button>
-   <h2>Safe Chat</h2><div class="grid" id="chatphrases" style="grid-template-columns:1fr 1fr"></div></div>
-
- <div id="mapov" class="hidden"><img src="assets/map.png" alt="World map"><div id="maprooms"></div>
-   <button class="x" style="position:absolute;top:12px;right:12px" onclick="this.parentElement.classList.add('hidden')">X</button></div>
-
- <div id="toast"></div>
-</div></div>
-<script src="src/rooms.js"></script>
-<script src="src/game.js"></script>
-<script>
- // map room jump buttons
- const mr=document.getElementById('maprooms');
- for(const [k,R] of Object.entries(ROOMS)){ const b=document.createElement('button'); b.className='hbtn'; b.textContent=R.name;
-   b.onclick=()=>{ enterRoom(k); document.getElementById('mapov').classList.add('hidden'); }; mr.appendChild(b); }
+		<script type="text/javascript" src="site-assets/inc/js/jquery-1.4.2.js"></script>
+		<script type="text/javascript" src="site-assets/inc/js/public_smo_scripts.js"></script>
+		
+		<script type="text/javascript" src="site-assets/inc/gpi.js"></script> 
+		
+<!--[if lte IE 6]>
+<script type="text/javascript">
+function correctPNG() // correctly handle PNG transparency in Win IE 5.5 & 6.
+{  
+   var arVersion = navigator.appVersion.split("MSIE")
+   var version = parseFloat(arVersion[1])
+   if ((version >= 5.5) && (document.body.filters)) 
+   {
+      for(var i=0; i<document.images.length; i++)
+      {
+         var img = document.images[i]
+		 
+         var imgName = img.src.toUpperCase()
+         if (imgName.substring(imgName.length-3, imgName.length) == "PNG")
+         {
+            var imgID = (img.id) ? "id='" + img.id + "' " : ""
+            var imgClass = (img.className) ? "class='" + img.className + "' " : ""
+            var imgTitle = (img.title) ? "title='" + img.title + "' " : "title='" + img.alt + "' "
+            var imgStyle = "display:inline-block;" + img.style.cssText 
+            if (img.align == "left") imgStyle = "float:left;" + imgStyle
+            if (img.align == "right") imgStyle = "float:right;" + imgStyle
+            if (img.parentElement.href) imgStyle = "cursor:hand;" + imgStyle
+            var strNewHTML = "<span " + imgID + imgClass + imgTitle
+            + " style=\"" + "width:" + img.width + "px; height:" + img.height + "px;" + imgStyle + ";"
+            + "filter:progid:DXImageTransform.Microsoft.AlphaImageLoader"
+            + "(src=\'" + img.src + "\', sizingMethod='scale');\"></span>" 
+            img.outerHTML = strNewHTML
+            i = i-1
+         }
+      }
+   } 
+  
+	function adjustBackgroundImage(index) {
+	    var backgroundImage = $(this).css('background-image');
+		if (backgroundImage != 'none' && backgroundImage.substring(backgroundImage.length - 5, backgroundImage.length - 2) == 'png')
+		{
+			backgroundImage = backgroundImage.substring(5, backgroundImage.length - 6);
+				//alert(backgroundImage); 
+			$(this).css('background-image', 'url("' + backgroundImage + '.gif")');
+			//alert('url("' + backgroundImage + '.gif")');
+			//$(this).css('background-image', 'none');
+			//$(this).css('filter', 'progid:DXImageTransform.Microsoft.AlphaImageLoader(src="' + backgroundImage + '", sizingMethod="scale")');
+		}
+	  }  
+	$('td').each(adjustBackgroundImage);
+	$('div').each(adjustBackgroundImage); 
+	
+	function adjustSubmitButton(index) {  
+		if ($(this).attr('type') == 'image') {
+			var img = $(this).attr('src'); 
+			if (img.substring(img.length-4, img.length) == '.png')
+			{ 
+				var imgGif = img.substring(1, img.length-4) + '.gif';
+				$(this).attr('src', imgGif);
+			}
+		}
+	}
+	
+	$('input').each(adjustSubmitButton);
+	
+	$("#lightwindow_container").css("background-image", "url('site-assets/images/home/popup_background.gif')");
+}
+window.attachEvent("onload", correctPNG);
 </script>
-</body></html>
+<![endif]-->
+
+
+<script language="javascript" type="text/javascript">
+//<![CDATA[
+	var gameswf;
+	function openGameBox(params) {
+		openFlashObject('gp1', 'Game2/Holder', params);
+	}
+
+	function openRegistrationBox(params) {
+		openFlashObject('gp2', 'site-assets/Register/registration', params);
+	}
+	
+	function openHomePage(params) {
+		openFlashObject('gp', 'Game2/Holder', params);
+	}
+	
+	function openFlashObject(id, url, params) {
+		if (!params)
+			params = '&refp=';//+c00k.get('ref');		
+		gameswf=new swf(id, url, 790, 510, 'version='+version+params);
+		$("#flashContent").html('<div style="width:790px; height:510px; text-align:center; ">'
+			+(version?gameswf.draw('', '', ''):'<br/><br/><br/><h1>New version being uploaded!</h1><h1>Please check back later...</h1>')  
+			+'</div>');
+	}
+	
+	function openPopup(url, title_image) {
+	    windowParams = {
+	        href: url,
+	        title: '',
+	        author: '',
+	        caption: '',
+	        width: 680,
+	        height: 420,
+	        top: 355,
+                title_image: title_image
+            };
+            if (title_image == null)
+                windowParams.title_image = 'site-assets/images/home/php_paneltitle_membership.png';
+            myLightWindow.activateWindow(windowParams);
+	}
+	
+	var version = 418
+;
+	
+	onsize = function() {
+
+		var x1 = $(window).width();
+		var y1 = $(window).height();
+
+		var gx=-305-(790-x1)/2, gy=-127-(510-y1)/2; // if(gx<0)gx=0;if(gy<0)gy=0;
+		gy = 0;
+		W.document.body.style.backgroundPosition = gx+'px '+gy+'px ';
+		
+		//if (dge('flashContent')) 
+		//{
+		//	//dge('flashContent').style.marginTop = ' px';
+		//	dge('flashContent').style.marginLeft = 5+'px';
+		//}
+		
+		$("#lightwindow").css("left", $(window).width()/2);
+		$("#lightwindow").css("top", 355);
+
+		//$("#lightwindow_title_bar_close_link").css("left", ($(window).width() + 660)/2);
+		
+		$("#newsButton").css("left", ($(window).width()-790-10)/2);
+		$("#helpButton").css("left", ($(window).width()-790-10)/2);
+		$("#flashContent").css("left", ($(window).width()-790-10)/2);
+		$("#footer").css("left", ($(window).width()-790-10)/2);
+
+
+		return true
+	}
+	
+	$(window).resize(onsize);    
+	
+	$.preloadImages("site-assets/images/home/GP_home_button_news2star.png", 
+						"site-assets/images/home/GP_home_button_help2.png",         
+						"site-assets/images/home/GP_home_button_account2.png",
+						"site-assets/images/home/GP_home_button_membership2.png",
+						"site-assets/images/home/GP_home_button_parents2.png",
+						"site-assets/images/home/GP_home_link_home2.png",
+						"site-assets/images/home/GP_home_link_contact2.png",
+						"site-assets/images/home/GP_home_link_terms2.png",
+						"site-assets/images/home/GP_home_link_privacy2.png",
+						"site-assets/images/home/GP_home_link_rules2.png"
+					);	
+					
+	function start() {
+		W.document.body.style.backgroundColor='#84B154';
+		W.document.body.style.backgroundRepeat='no-repeat';
+		W.document.body.style.backgroundImage='url(site-assets/images/GameFrame2.jpg)';		
+		openHomePage(); 
+		onsize();
+		
+		var page = '';
+		var gotoFlash = '';
+		//openRegistrationBox('&refp="&invite=');
+		if (page == 'flash_registration')
+			openRegistrationBox('&refp=&invite=');
+		else if (page == 'flash_game')
+			gotoFlash = 'login';
+		else if (page == 'bungee')
+			gotoFlash = 'bungee';
+		//else if (page == 'forgot_password')
+			//openPopup('/forgot_password.php');
+                else if (page == 'flower')
+                    openFlashObject('gp3', 'Flower/FlowerSurpriseEntry', "");  // /Flower/FlowerSurpriseEntry
+
+                if (gotoFlash != '')  
+                    openGameBox('&refp=&goto=' + gotoFlash);
+	}
+		
+	var dontScrollMe = true;
+	
+//]]>	
+</script>
+	
+
+	<script type="text/javascript">
+		var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+		document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+	</script>
+	<script type="text/javascript">
+		var pageTracker=_gat._getTracker("UA-6273242-1");pageTracker._trackPageview();       
+	</script>
+		
+	</head>
+	
+<body onload="start();" class="homePage">
+	
+<div id="wrapper">
+	<center>
+		<div style="margin-right:auto; margin-left:auto; width:800px;" align="center">
+
+			<div id = "newsButton"><a href="news.html" class="lightwindow page-options" style="color:white" params="lightwindow_type=external,lightwindow_top=355,lightwindow_width=680,lightwindow_height=420,lightwindow_title='News',lightwindow_title_image='/images/home/php_paneltitle_news.png'" ><img border="0" src="site-assets/images/home/GP_home_button_news1star.png" onmouseover="swapImage(this, 'site-assets/images/home/GP_home_button_news2star.png')" onmouseout="swapImage(this, 'site-assets/images/home/GP_home_button_news1star.png')" alt=''/></a></div>
+			<div id = "helpButton"><a href="faqs.html" class="lightwindow page-options" style="color:white" params="lightwindow_type=external,lightwindow_top=355,lightwindow_width=680,lightwindow_height=420,lightwindow_title='Help',lightwindow_title_image='/images/home/php_paneltitle_help.png'" ><img border="0" src="site-assets/images/home/GP_home_button_help1.png" onmouseover="swapImage(this, 'site-assets/images/home/GP_home_button_help2.png')" onmouseout="swapImage(this, 'site-assets/images/home/GP_home_button_help1.png')" alt='' /></a></div>
+			
+			<div id = "flashContent"> </div>
+
+			<noscript>
+			<h1 style="color:white;text-align:center;width:100%;padding:44px 0px">
+			You must have JavaScript enabled to play GardenParty!
+			</h1>
+			</noscript>
+			
+			<table id = "footer" width="790">
+				<tr>
+					<td align="center" colspan = "3">
+						<a href="login.html" class="lightwindow page-options" style="color:white" params="lightwindow_type=external,lightwindow_top=355,lightwindow_width=680,lightwindow_height=420,lightwindow_title='My Account',lightwindow_title_image='/images/home/php_paneltitle_account.png'" ><img border="0" src="site-assets/images/home/GP_home_button_account1.png" onmouseover="swapImage(this, 'site-assets/images/home/GP_home_button_account2.png')" onmouseout="swapImage(this, 'site-assets/images/home/GP_home_button_account1.png')" alt='' /></a>
+						&nbsp;
+						<a href="signup.html" class="lightwindow page-options" style="color:white" params="lightwindow_type=external,lightwindow_top=355,lightwindow_width=680,lightwindow_height=420,lightwindow_title='VIG membership',lightwindow_title_image='/images/home/php_paneltitle_membership.png'" ><img border="0" src="site-assets/images/home/GP_home_button_membership1.png" onmouseover="swapImage(this, 'site-assets/images/home/GP_home_button_membership2.png')" onmouseout="swapImage(this, 'site-assets/images/home/GP_home_button_membership1.png')"  alt=''/></a>
+						&nbsp;
+						<a href="parents.html" class="lightwindow page-options" style="color:white" params="lightwindow_type=external,lightwindow_top=355,lightwindow_width=680,lightwindow_height=420,lightwindow_title='Parents&#39; Patch',lightwindow_title_image='/images/home/php_paneltitle_parents.png'" ><img border="0" src="site-assets/images/home/GP_home_button_parents1.png" onmouseover="swapImage(this, 'site-assets/images/home/GP_home_button_parents2.png')" onmouseout="swapImage(this, 'site-assets/images/home/GP_home_button_parents1.png')"  alt=''/></a>
+					</td>
+				</tr>
+
+				<tr>
+					<td align="left" width="20%">
+						<a href='http://www.caru.org/caru.aspx?id=705242735' target="_blank"><img border="0" src="site-assets/images/home/GP_home_mark2_dummy.png"  alt=''/></a>
+					</td>
+					<td align="center" width="60%">
+					
+						<a href="index.html" style="color:white" onclick="openHomePage(); return false;"><img border="0" src="site-assets/images/home/GP_home_link_home1.png" onmouseover="swapImage(this, 'site-assets/images/home/GP_home_link_home2.png')" onmouseout="swapImage(this, 'site-assets/images/home/GP_home_link_home1.png')"  alt='' /></a>
+						&nbsp;
+						<a href="contact.html" class="lightwindow page-options" style="color:white" params="lightwindow_type=external,lightwindow_top=355,lightwindow_width=680,lightwindow_height=420,lightwindow_title='Contact',lightwindow_title_image='/images/home/php_paneltitle_contact.png'" ><img border="0" src="site-assets/images/home/GP_home_link_contact1.png" onmouseover="swapImage(this, 'site-assets/images/home/GP_home_link_contact2.png')" onmouseout="swapImage(this, 'site-assets/images/home/GP_home_link_contact1.png')" alt='' /></a>
+						&nbsp;
+						<a href="terms.html" class="lightwindow page-options" style="color:white" params="lightwindow_type=external,lightwindow_top=355,lightwindow_width=680,lightwindow_height=420,lightwindow_title='Terms and Conditions',lightwindow_title_image='/images/home/php_paneltitle_terms.png'" ><img border="0" src="site-assets/images/home/GP_home_link_terms1.png" onmouseover="swapImage(this, 'site-assets/images/home/GP_home_link_terms2.png')" onmouseout="swapImage(this, 'site-assets/images/home/GP_home_link_terms1.png')" alt=''  /></a>
+						&nbsp;
+						<a href="privacy.html" class="lightwindow page-options" style="color:white" params="lightwindow_type=external,lightwindow_top=355,lightwindow_width=680,lightwindow_height=420,lightwindow_title='Privacy Policy',lightwindow_title_image='/images/home/php_paneltitle_privacy.png'" ><img border="0" src="site-assets/images/home/GP_home_link_privacy1.png" onmouseover="swapImage(this, 'site-assets/images/home/GP_home_link_privacy2.png')" onmouseout="swapImage(this, 'site-assets/images/home/GP_home_link_privacy1.png')" alt=''  /></a>
+						&nbsp;
+						<a href="rules.html" class="lightwindow page-options" style="color:white" params="lightwindow_type=external,lightwindow_top=355,lightwindow_width=680,lightwindow_height=420,lightwindow_title='Rules',lightwindow_title_image='/images/home/php_paneltitle_rules.png'" ><img border="0" src="site-assets/images/home/GP_home_link_rules1.png" onmouseover="swapImage(this, 'site-assets/images/home/GP_home_link_rules2.png')" onmouseout="swapImage(this, 'site-assets/images/home/GP_home_link_rules1.png')" alt=''  /></a>
+						
+						<br/><br/>
+						
+						<font class="gpwFont" color="white"><small>&copy; 2008-2010 Asylum Entertainment UK Ltd.</small></font>
+						
+					</td>
+					<td align="right" width="20%">
+						<img src="site-assets/images/home/GP_home_mark1.png" alt='' />
+					</td>
+				</tr>
+			</table>
+
+			<div style="text-align:center;"><div style="margin:0 auto;">
+			
+			<br/>
+
+			</div></div>
+		
+		</div>
+		
+	</center>
+</div>	
+<div id="disableScrollingInThisWindow"></div>
+
+<!-- Recreation: the original Flash loader (Holder.swf, the real 1,260-byte
+     loader) is played with Ruffle; the client it tried to load (WowGarden.swf)
+     was never archived, so clicking the player enters the recreation. -->
+<script src="https://unpkg.com/@ruffle-rs/ruffle@latest/dist/ruffle.min.js"></script>
+<script>
+window.openFlashObject = function(){};
+window.openGameBox = function(){};
+window.openRegistrationBox = function(){};
+window.addEventListener('DOMContentLoaded', function(){
+  var fc = document.getElementById('flashContent');
+  if (!fc || !window.RufflePlayer) return;
+  var p = RufflePlayer.newest().createPlayer();
+  p.style.width = '790px'; p.style.height = '510px';
+  var a = document.createElement('a');
+  a.href = 'play/'; a.title = 'Play the Garden Party World recreation';
+  a.appendChild(p); fc.innerHTML = ''; fc.appendChild(a);
+  p.load('site-assets/Game2/Holder.swf');
+});
+</script>
+</body>
+</html>
+
