@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Garden Party World — Recreation</title>
+<style>
+ html,body{margin:0;background:#14280f;font-family:Verdana,sans-serif;overflow:hidden}
+ #stage{width:100vw;height:100vh;display:flex;align-items:center;justify-content:center}
+ #screen{position:relative;width:min(100vw,177.78vh);aspect-ratio:16/9;background:#000;overflow:hidden;border-radius:6px;user-select:none}
+ #bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+ #tint{position:absolute;inset:0;pointer-events:none;transition:background 1s}
+ .panel{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:rgba(15,35,10,.5);z-index:8}
+ .hidden{display:none!important}
+ .btn{background:linear-gradient(#8fd14f,#5da32c);border:3px solid #2f6118;border-radius:14px;color:#fff;font-size:clamp(16px,2.4vw,28px);font-weight:bold;padding:12px 44px;cursor:pointer;box-shadow:0 4px 0 #2f6118;text-shadow:1px 2px 2px rgba(0,0,0,.4)}
+ .btn.alt{background:linear-gradient(#ffd94d,#f0a92e);border-color:#8a5d10;box-shadow:0 4px 0 #8a5d10;color:#5b3d05;text-shadow:none}
+ .btn:hover{filter:brightness(1.1)}
+ h1.title{color:#fff;text-shadow:2px 3px 4px #000;font-size:clamp(20px,3.4vw,40px);margin:0}
+ #avatar{position:absolute;width:8.5%;transform:translate(-50%,-100%);pointer-events:none;z-index:4;filter:drop-shadow(0 6px 4px rgba(0,0,0,.35))}
+ #bubble{position:absolute;z-index:6;background:#fff;border:3px solid #5da32c;border-radius:14px;padding:6px 14px;font-size:clamp(11px,1.5vw,17px);left:50%;top:8%;transform:translateX(-50%);opacity:0;transition:opacity .2s;pointer-events:none}
+ #bubble.show{opacity:1}
+ .exit{position:absolute;z-index:3;cursor:pointer;border:3px dashed rgba(255,235,150,0);border-radius:12px;display:flex;align-items:flex-end;justify-content:center}
+ .exit:hover{border-color:rgba(255,235,150,.9);background:rgba(255,240,170,.15)}
+ .exit span{background:rgba(30,60,20,.88);color:#ffe98a;border-radius:10px;padding:3px 10px;font-size:clamp(10px,1.3vw,15px);font-weight:bold;opacity:0}
+ .exit:hover span{opacity:1}
+ .npc{position:absolute;z-index:3;transform:translate(-50%,-100%);cursor:pointer;text-align:center}
+ .npcdot{width:2.2vw;height:2.2vw;min-width:22px;min-height:22px;margin:0 auto;background:radial-gradient(circle at 35% 35%,#ffe98a,#f0a92e);border:3px solid #8a5d10;border-radius:50%}
+ .npctag{background:rgba(30,60,20,.88);color:#fff;border-radius:9px;padding:2px 9px;font-size:clamp(10px,1.2vw,14px);font-weight:bold;margin-bottom:3px;white-space:nowrap}
+ #topbar{position:absolute;top:8px;left:10px;right:10px;display:flex;justify-content:space-between;z-index:7;pointer-events:none}
+ .pill{background:rgba(30,60,20,.88);color:#fff;border:2px solid #8fd14f;border-radius:18px;padding:5px 16px;font-weight:bold;font-size:clamp(11px,1.5vw,17px)}
+ #hud{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:center;gap:8px;padding:9px;z-index:7}
+ .hbtn{background:rgba(30,60,20,.9);color:#fff;border:2px solid #8fd14f;border-radius:11px;padding:8px 15px;cursor:pointer;font-weight:bold;font-size:clamp(11px,1.4vw,16px)}
+ .hbtn:hover{background:rgba(60,110,35,.95)}
+ .panel-float{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(680px,88%);max-height:82%;overflow-y:auto;background:#fdf6d8;border:4px solid #5da32c;border-radius:16px;padding:18px;z-index:9;box-shadow:0 12px 40px rgba(0,0,0,.5)}
+ .panel-float h2{margin:0 0 10px;color:#2f6118}
+ .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:9px}
+ .shopitem{background:#fff;border:2px solid #b9d97a;border-radius:11px;padding:10px;cursor:pointer;font-family:inherit;text-align:left}
+ .shopitem:hover{border-color:#5da32c;background:#f2ffd2}
+ .qrow{background:#fff;border:2px solid #b9d97a;border-radius:10px;padding:9px 12px;margin-bottom:7px;color:#234}
+ .x{float:right;background:#c0392b;color:#fff;border:none;border-radius:8px;padding:5px 12px;cursor:pointer;font-weight:bold}
+ #toast{position:absolute;left:50%;bottom:12%;transform:translateX(-50%);background:rgba(20,45,12,.94);color:#ffe98a;border:2px solid #8fd14f;border-radius:13px;padding:10px 22px;font-weight:bold;font-size:clamp(12px,1.6vw,18px);opacity:0;transition:opacity .25s;z-index:10;pointer-events:none;text-align:center;max-width:86%}
+ #toast.show{opacity:1}
+ #plantbar{position:absolute;right:10px;top:52px;z-index:7;display:none}
+ #mapov{position:absolute;inset:0;background:rgba(0,0,0,.65);z-index:9;display:flex;align-items:center;justify-content:center;gap:14px}
+ #mapov img{max-height:90%;max-width:62%;border:4px solid #8fd14f;border-radius:10px}
+ #maprooms{display:flex;flex-direction:column;gap:6px;max-height:90%;overflow-y:auto}
+ .charpick{display:flex;gap:3vw;align-items:flex-end}
+ .char{cursor:pointer;text-align:center;color:#fff;font-weight:bold}
+ .char img{height:25vh}.char:hover img{transform:scale(1.07)}
+</style></head>
+<body>
+<div id="stage"><div id="screen">
+ <img id="bg" src="assets/mainmenu.png" alt="">
+ <div id="tint"></div>
+ <img id="avatar" class="hidden" src="assets/sprites/boy_idle.png" alt="">
+ <div id="bubble"></div>
+ <div id="exits"></div><div id="npcs"></div>
+
+ <div id="menu" class="panel" style="background:rgba(15,35,10,.22)">
+   <img src="assets/logo.png" style="width:52%" alt="Garden Party World">
+   <button class="btn" onclick="toServers()">Play</button>
+   <div style="color:#fff;font-size:12px;opacity:.9">A faithful recreation, built only from archived original assets &amp; evidence</div>
+ </div>
+
+ <div id="servers" class="panel hidden">
+   <h1 class="title">SELECT A SERVER!</h1>
+   <button class="btn" onclick="pickServer(false)">Fairlawn</button>
+   <button class="btn" onclick="pickServer(false)">Garden Server</button>
+   <button class="btn alt" onclick="pickServer(true)">SAFE SERVER (chat disabled)</button>
+ </div>
+
+ <div id="chars" class="panel hidden">
+   <h1 class="title">Choose your character</h1>
+   <div class="charpick">
+     <div class="char" onclick="pickChar('boy_idle.png')"><img src="assets/sprites/boy_idle.png"><div>Boy</div></div>
+     <div class="char" onclick="pickChar('girl_idle.png')"><img src="assets/sprites/girl_idle.png"><div>Girl</div></div>
+     <div class="char" onclick="pickChar('bear_idle.png')"><img src="assets/sprites/bear_idle.png"><div>Bear</div></div>
+   </div>
+ </div>
+
+ <div id="world" class="hidden">
+   <div id="topbar">
+     <div class="pill">Orbs: <span id="orbs">0</span></div>
+     <div class="pill" id="roomname">Timber Town</div>
+     <div class="pill" id="pepeq">Pepe: 0/16</div>
+   </div>
+   <div id="plantbar"><button class="hbtn" onclick="openInv()">Plant a seed (open inventory)</button></div>
+   <div id="hud">
+     <button class="hbtn" onclick="openMap()">Map</button>
+     <button class="hbtn" onclick="openInv()">Inventory (<span id="invcount">0/200</span>)</button>
+     <button class="hbtn" onclick="openQuests()">Quests</button>
+     <button class="hbtn" id="chatbtn" onclick="openChat()">Chat</button>
+     <button class="hbtn" onclick="toast('Mini-games: play the original BusyBee & Jet Mission SWFs in the archive repo (03_web_live/kongregate) via Ruffle — in-world game rooms come next.')">Games</button>
+   </div>
+ </div>
+
+ <div id="shop" class="panel-float hidden"><button class="x" onclick="this.parentElement.classList.add('hidden')">X</button>
+   <h2>Alf's Shop — Seeds</h2><div class="grid" id="shopgrid"></div>
+   <div style="margin-top:8px;color:#567">Grow seeds in your Garden. Rare pets hide in Pet Seeds!</div></div>
+
+ <div id="inv" class="panel-float hidden"><button class="x" onclick="this.parentElement.classList.add('hidden')">X</button>
+   <h2>Inventory</h2><div class="grid" id="invgrid"></div></div>
+
+ <div id="quests" class="panel-float hidden"><button class="x" onclick="this.parentElement.classList.add('hidden')">X</button>
+   <h2>Quests</h2><div id="questlist"></div></div>
+
+ <div id="chat" class="panel-float hidden" style="width:min(430px,86%)"><button class="x" onclick="this.parentElement.classList.add('hidden')">X</button>
+   <h2>Safe Chat</h2><div class="grid" id="chatphrases" style="grid-template-columns:1fr 1fr"></div></div>
+
+ <div id="mapov" class="hidden"><img src="assets/map.png" alt="World map"><div id="maprooms"></div>
+   <button class="x" style="position:absolute;top:12px;right:12px" onclick="this.parentElement.classList.add('hidden')">X</button></div>
+
+ <div id="toast"></div>
+</div></div>
+<script src="src/rooms.js"></script>
+<script src="src/game.js"></script>
+<script>
+ // map room jump buttons
+ const mr=document.getElementById('maprooms');
+ for(const [k,R] of Object.entries(ROOMS)){ const b=document.createElement('button'); b.className='hbtn'; b.textContent=R.name;
+   b.onclick=()=>{ enterRoom(k); document.getElementById('mapov').classList.add('hidden'); }; mr.appendChild(b); }
+</script>
+</body></html>
