@@ -48,7 +48,7 @@ function inPoly(x,y,poly){ let inside=false; for(let i=0,j=poly.length-1;i<poly.
   if(((yi>y)!==(yj>y)) && (x < (xj-xi)*(y-yi)/(yj-yi)+xi)) inside=!inside; } return inside; }
 
 function enterRoom(key){ const R = ROOMS[key]; state.room=key; state.x=50; state.y=88; state.tx=50; state.ty=88;
-  $("bg").src = "assets/rooms/"+R.img; $("roomname").textContent = R.name;
+  $("bg").src = "assets/"+R.img; $("roomname").textContent = R.name;
   const ex = $("exits"); ex.innerHTML="";
   for(const e of R.exits){ const d=document.createElement("div"); d.className="exit";
     d.style.cssText=`left:${e.x}%;top:${e.y}%;width:${e.w}%;height:${e.h}%`;
