@@ -26,7 +26,9 @@ verdicts; per-video detail in `archive:04_youtube/wave2/<slug>/scene_log.md`),
 `kongregate_metadata.md` [KONG], `research_client_and_disc.md` [DISC],
 `research_remaining_context.md` [CONTEXT], `research_surprisegarden_and_fansites.md`
 [SURPRISE], `research_fmhy_sweep.md` [FMHY], `research_wowgarden_and_atrisk.md` [WOW],
-`website_recreation_build.md` [WEBSITE].
+`website_recreation_build.md` [WEBSITE], `research_helper_live_full.md`
+[research_helper_live_full.md] (full live harvest of Barbere's Garden Party Helper blog,
+235 posts, added 2026-12-10/11).
 
 **Conventions.** "FINDS/" = `archive:01_originals_from_user/extracted/GardenPartyWorld
 FINDS/GardenPartyWorldAssets/`. Grades for art: **A** clean plate · **B** full room with
@@ -41,9 +43,9 @@ avatars/UI on top · **C** partial/low-res · **D** text-only, no image [AUDIT].
 | Title | Garden Party / Garden Party World; tagline "Grow Your Own Fun!" | [MASTER §1] |
 | Pre-release name | **"Wow! Garden"** (wowgarden.net) — a 2007 community co-design project (Design Contributor / Design Leader roles, character voting via a `ConstructionKit.swf`) | [FMHY], [WOW] |
 | Rename | By June 2008 the wowgarden.net pages carry "Garden Party" titles while body copy still says WOW!Garden — the rename happened on the live site in 2008 | [WOW] |
-| Developer | **Asylum Entertainment UK Ltd** (London; art-contest postal address: 300 Upper Street, Islington) | [MASTER §1], [FANSITES §2] |
+| Developer | **Asylum Entertainment UK Ltd** (London; art-contest postal address: 300 Upper Street, Islington), with **DX** named as co-maker ("Garden Party is made by Asylum Entertainment and DX", 2009-04-04; DX's big clients included EA and Microsoft) | [MASTER §1], [FANSITES §2], [research_helper_live_full.md] |
 | Later operator | **OysterWorld Ltd** (formed June 2011 per its Gust profile; site footer "© 2008-2013 Oysterworld Ltd"; address 300 Upper Street, London N1 2TU — the same building as Asylum) | [MASTER §1], [CONTEXT §3] |
-| Open beta | **Monday 1 September 2008**; beta ended with 3 months' free subscription for beta players; a beta hat was awarded (contest winner Brunomoraes, 18 Jun 2009) | [FANSITES §§1,4] |
+| Open beta | **Monday 1 September 2008**. Beta-end timeline pinned by the Helper harvest: breaking-news "beta ending" by 2009-01-06; 50,000 Orbs to all beta testers 2009-05-14; beta hats delivered 2009-06-18; **beta over and paid memberships start 2009-08-03** (see §9.4); beta memberships ended **2009-11-29** (announced for 30 Nov, ended a day early). Beta players received 3 months' free subscription. The beta-hat design contest winner was **BRUNOMORAES** — announced 2009-04-23 per Helper, while [FANSITES §§1,4] dates the award 18 Jun 2009 (the delivery date); both claims recorded, see §19.3 | [FANSITES §§1,4], [research_helper_live_full.md] |
 | Release | **13 November 2009** (PC), boxed exclusive at GAME, SRP £4.99 | [MASTER §1], [DISC §2.1] |
 | US launch | Press release 4 January 2011 (Newswire); NAPPA honors October 2010 | [MASTER §1] |
 | Decline | Last content update ≈ November 2012 (inferred from a July 2014 community post); shutdown was announced as temporary maintenance ("come back in few days") and never returned; the domain later lapsed to a parked page | [FAIRWOOD §1.2], [FANSITES §5], [MASTER §2] |
@@ -54,7 +56,13 @@ avatars/UI on top · **C** partial/low-res · **D** text-only, no image [AUDIT].
 - GGX tracked builds **v264 → v391** (Dec 2008–Aug 2009), including: BusyBeez launch
   (30 Jan 2009), Trophies (11 Feb 2009), Tomato Dungeon reopening (30 May 2009), food/kitchen
   system (**v383**, 18 Jun 2009), Help button replacing the Moderator button (**v391**,
-  17 Aug 2009) [FANSITES §1].
+  17 Aug 2009) [FANSITES §1]. Helper pins further client versions: the **"353 update"**
+  (Apr 2009), **update 386** on 2009-06-25, and **393 → 394** on 2009-09-22; after beta the
+  displayed version number stopped changing with updates (frozen/unreliable)
+  [research_helper_live_full.md]. **Date conflict:** Helper also records a tomato-monster
+  game enterable again by **2009-05-12**, against the GGX-derived 30 May 2009 reopening
+  above — possibly an earlier/different opening; both dates stand (§10.9, §19.3)
+  [research_helper_live_full.md].
 - The loader file itself was still being versioned years later: `Holder.swf?version=` values
   126–515 are captured 2013–2019 [DISC §1.2].
 
@@ -134,7 +142,12 @@ One true grade-A screen survives: `FINDS/GPW_SelectAServer.png` [AUDIT S5]. Spec
   recoverable and must not be invented (§19).
 - Legend/columns: **"Amount of Gardeners Online"**, **"Amount of Buddies Online"**, and
   **"SAFE SERVER (Chat disabled)"** [FRAMES1 §1, AUDIT S5].
-- A UK/US server split existed by 2009 [FANSITES §1].
+- A UK/US server split existed by 2009 [FANSITES §1]; the Helper harvest dates its
+  introduction to the **2009-08-03 beta-end update bundle**: server select at login
+  (United States or UK server), a redesigned sign-in page, gift restrictions (only
+  members can receive gifts; non-beta players cannot send), non-member growing limits
+  (member items shown faded), a redesigned trophies case, and message-list changes
+  [research_helper_live_full.md].
 - **SAFE SERVER rule:** on that server, chat is disabled. A rebuild must implement it as a
   server flag that suppresses the chat UI entirely, not merely filters it.
 
@@ -159,7 +172,8 @@ bubbles**, a **quest bar** along the bottom showing the tracked quest + progress
 ("Colouring in the Painting Game will earn you orbs." — with "Don't show this pop-up again"
 and Next) [FRAMES1 §1], toasts ("You bought something") [FRAMES1 §1], and a **SOUND ON/OFF**
 toggle visible in several rooms [AUDIT rows 17, 23–24]. The **CARD** window (§5.3) and the
-map overlay (§4.2) complete the chrome. Cleanest HUD specimens:
+map overlay (§4.2) complete the chrome. Clicking to walk shows a **small translucent
+ring at the click destination** (added 2009-04-07) [research_helper_live_full.md]. Cleanest HUD specimens:
 `FINDS/GPW_RoomTown.png`, `FINDS/GPW_RoomTreeHouse.png` [AUDIT S13].
 
 ---
@@ -247,7 +261,7 @@ recovery plan [AUDIT §3], [FRAMES2 §4].
 | 28 | **BeeGame Rooms 1–3 (background art)** | Three tall scrolling room backgrounds, 790×1530 | — | `archive:10_extracted_swf/BusyBee/images/358.jpg`, `363.jpg`, `365.jpg` — **grade A original art** | Original — but **which file is Room 1 vs 2 vs 3 is unverified** (§19) |
 | 29 | **Flower variant** | The Flower Surprise layout of the same world (via surprisegarden.com / `?page=flower`) | Bee tutorial in progress in the surviving frames | Frames only (goodbye @ 1:35.43, 1:48.34) + frameset evidence [SURPRISE] | NONE — rebuild as a re-dressing of the standard plates; flag as reconstructed variant |
 | 30 | **Friendship Hut (interior)** | **Unknown** — exterior sign only (bottom-right of TownEXTRAPHOTO) | A "FRIENDSHIP CLUB COMPETITION" ran on the forum [CONTEXT §4] | **No image exists** | NONE — **grade D; do not fabricate** |
-| 31 | **Play Den** | Named in FairWood's location list only; hosted a limited-time Halloween game (§15) | Halloween game (2013) | **No image exists** | NONE — **grade D; do not fabricate** |
+| 31 | **Play Den** | Named in FairWood's location list; hosted a limited-time Halloween game (§15). **Entrance located:** a Play Den door inside the room where you pick a Busy Bees game, present by 2009-03-09 [research_helper_live_full.md]; the interior itself is still unseen | Halloween game (2013) | **No image exists** (entrance dated, interior unseen) | NONE — **grade D; do not fabricate** |
 
 ### 4.4 The two FINDS mislabels (critical — read before using any room art)
 1. `FINDS/GPW_RoomCorridor.png` is **not** the Corridor — it is the Jigsaw Cavern junction
@@ -374,6 +388,7 @@ visitable (§4.3 row 4).
 | Bee seed | — | Sold by **"Willy"** in Sep 2008 (see §16.2 on Willy/Alf) | [FANSITES §4] |
 | Pet seed | — | Grows into a **pet** | [FAIRWOOD §1.5] |
 | Unnamed winter seeds | 200 / 300 Orbs | Winter-2009 stock | [FANSITES §2] |
+| Floor Seed | **800 Orbs** at Alf's from 2009-07-16 | Grows new floors; before that obtainable only from the space game (growable from 2009-04-04) | [research_helper_live_full.md] |
 
 Exact per-seed prices inside the 100–250 band are **not** individually evidenced (§19).
 
@@ -437,7 +452,12 @@ prompt "WOULD YOU LIKE TO HELP ME BY COLLECTING HONEY? CLICK ON ME TO BEGIN."
 - The in-world **SELL** window sells items back: "SELL ITEM FOR <price>", Furniture
   category, and a **"BEST OFFER — SELL!"** flow for a Christmas Tree [FRAMES1 §1],
   [FRAMES2 §2].
-- **Price points evidenced:** seeds (§7.2); **Princess hat 2,000 Orbs** [FANSITES §4];
+- **Hidden items** (from 2009-06-21) are not hidden in the world despite the name: they sit
+  in Alf's shop under the old hat/face/wig seeds as **priced seed tiers** — the more you
+  pay, the better the chance of a new item (price = rarity odds) [research_helper_live_full.md].
+- **Price points evidenced:** seeds (§7.2); **Valentine cards 100 / 250 / 500 Orbs** each
+  (buyable to send to friends, Feb 2009); **Floor Seed 800 Orbs** (§7.2);
+  **Princess hat 2,000 Orbs** [FANSITES §4], [research_helper_live_full.md];
   **Music Card 2 — 200 Orbs** [FRAMES2 §2]; in-world BUY signs at 65 / 200 / 70,000
   [FRAMES1 §1] and 100 / 200 / 1,500 [FRAMES1 §3]. First **25% sale: January 2010**
   [FANSITES §2].
@@ -461,7 +481,15 @@ prompt "WOULD YOU LIKE TO HELP ME BY COLLECTING HONEY? CLICK ON ME TO BEGIN."
 - **Upsell surface:** the "Members Only" popup — "Why not become a V.I.G. member today?
   All you have to do is click on the button below!" with the V.I.G. Membership badge
   [FRAMES1 §4].
-- Beta members' subscriptions began expiring 3 Oct 2009 [FANSITES §1].
+- **Beta-end bundle (2009-08-03):** beta over, paid memberships start, with the server
+  select, gift restrictions and non-member growing limits listed in §3.3
+  [research_helper_live_full.md].
+- **Beta membership expiry — conflicting claims, both recorded:** [FANSITES §1] says beta
+  members' subscriptions began expiring 3 Oct 2009, and a Helper post of 2009-10-02 says
+  they expire 30 Oct 2009; but Helper's later posts record the announced end as
+  **30 Nov 2009**, with memberships actually ending a day early on **29 Nov 2009**
+  [research_helper_live_full.md]. The Oct dates may be an earlier announced date later
+  extended, or a misreading; see §19.3.
 
 ### 9.5 The GAME retail disc bundle
 Boxed PC/Mac CD, GAME exclusive, **£4.99**, product code **r342996**, **EAN 5034410024078**,
@@ -552,7 +580,11 @@ Played **against the COMPUTER**, with hand icons and both avatars shown [FRAMES1
 - **Tomato picking** in Tomato Cave: "You picked up a Tomato?!" [FRAMES1 §§2–3].
 - **Tomato Catch** (quest): a known glitch let **any** tomato satisfy it [FRAMES2 §2].
 - **Tomato Dungeon**: reopened 30 May 2009 as a **monster-tag game replacing Exploding
-  Tomatoes** [FANSITES §1].
+  Tomatoes** [FANSITES §1]. **Conflict:** Helper records the Tomato Bomb game enterable
+  again by **2009-05-12** ("reopening"; being zapped turns you into a big tomato monster,
+  a big monster zapping you turns you into a little monster) — possibly an
+  earlier/different opening than the 30 May date; both stand (§19.3)
+  [research_helper_live_full.md].
 - **Hot Tomato**: returned Nov 2008 via Lazy Lagoon [FANSITES §4].
 At Halloween, tomatoes become pumpkins [FAIRWOOD §1.2].
 
@@ -631,7 +663,10 @@ Halloween **skull quest** (2008 beta) [FRAMES2 §2]; Springo's **unscramble-word
   chat is otherwise disabled.
 - **Free chat with a filter:** typing a blocked message returns the refusal text, verbatim:
   **"Whoops! I'm afraid that what you've typed isn't quite correct!…"** [FRAMES2 §2]. An
-  updated "Oops Message" design was news-worthy in Mar 2013 [FAIRWOOD §2.2].
+  updated "Oops Message" design was news-worthy in Mar 2013 [FAIRWOOD §2.2]. The filter
+  also gives immediate feedback while typing: a bad word — or a number over 5 digits long —
+  **turns the typed text red** in the chat box (documented 2009-04-01)
+  [research_helper_live_full.md].
 - **Enforcement:** the swear filter **auto-bans 24 hours, permanently on the 3rd offence**
   (Parents page) [FANSITES §4].
 - **Whisper (PM) chat** exists as a popup [FRAMES2 §2]; speech appears in **bubbles** over
@@ -682,7 +717,10 @@ Halloween **skull quest** (2008 beta) [FRAMES2 §2]; Springo's **unscramble-word
 
 ## 14. Trophies & progression
 
-- **Trophies launched 11 February 2009**: **bronze / silver / gold**, displayed on a
+- **Trophies launched 11 February 2009**: **bronze / silver / gold** in **16 categories**
+  (listed 2009-02-11): Conkers, rps, fishing, jigsaw, dancing, painting, jet, basketball,
+  market, gifts, tomato, shopping, party, fashion, loyalty, bee game
+  [research_helper_live_full.md]. Displayed on a
   **shelf under the fish tanks**, **non-tradeable**; the system was reset on 13 Feb 2009
   [FANSITES §1].
 - The CARD has a **Trophies tab with progress bars** [FRAMES2 §2].
@@ -702,21 +740,25 @@ Halloween **skull quest** (2008 beta) [FRAMES2 §2]; Springo's **unscramble-word
 
 | Event | Content (evidenced) | Source |
 |---|---|---|
-| **Halloween** | 2008 beta: decorated shops, a **skull quest**, graveyard/maze dressing. Oct 2010: the **Blobster** costume quest (§5.4). Oct 2013: **Franky** + **Jumble Words**, a **Play Den** Halloween game, limited shop items, **tomatoes → pumpkins**, a broomstick flight game; 2012 update: new hats, pet Ruby Drop for all, a members costume, a new game | [FRAMES2 §2], [FAIRWOOD §1.2], [CONTEXT §3] |
+| **Halloween** | 2008 beta: decorated shops, a **skull quest**, graveyard/maze dressing. **Oct 2009** (fully documented by Helper): **permanent night** regardless of local time, green Orbs icon, pumpkin loading screen, free pumpkin hat in 3 rooms, a **tombstone-click item hunt** in 7 rooms (Jungle Falls, Play Den, Boat Drop, Corridor, Rock Heights, Jigsaw Caverns, Lazy Lagoon — empty tombstones pop up "nothing but worms"), paint-a-witch, Frankenstein jigsaw; costumes **Edward** and **bouncing bob** (members), **Marvin** (non-member, right grave at the right time), secret party prize **"harry"**; Alf's Special-section house items (witch-in-moon background, pumpkin tree-house top, jack-o-lantern background); **Frankie** hosted the moderator competitions and gave out costumes [research_helper_live_full.md]. Oct 2010: the **Blobster** costume quest (§5.4). Oct 2013: **Franky** + **Jumble Words**, a **Play Den** Halloween game, limited shop items, **tomatoes → pumpkins**, a broomstick flight game; 2012 update: new hats, pet Ruby Drop for all, a members costume, a new game | [FRAMES2 §2], [FAIRWOOD §1.2], [CONTEXT §3] |
 | **Christmas / winter** | **Santa NPC** and a **Christmas grotto room** (stage + curtains); Tunnel grotto dressing (§4.3 row 13); winter items incl. **panda costumes, Igloo Roof, Polar Bear Pet**; tree hat/reindeer from Space, blue snowflake from Bee game | [FRAMES2 §2], [MASTER §5], [FANSITES §2] |
 | **Thanksgiving** | **Turkey NPC replaces Alf's wife**; a turkey named **GOBBLER** (named by player JONQUIL); **turkey jigsaw**; **nightly fireworks** in Timber Town; shop rares; a **banquet table**; **Turkey's Choice** daily winners, 28 Nov–2 Dec 2009 | [FAIRWOOD §§1.2, 1.5], [FANSITES §2], [CONTEXT §1] |
-| **Easter / Spring** | **Springo** the bunny: say hi, play his **unscramble-words** game; free players get striped eggs, dotty eggs, bunny ears; V.I.G. get golden-egg contents. 2010: an **egg hunt in 7 named locations**; the Corridor chest → **pet Springo** or bunny suit; a **magical bunny whose colour matches your hair colour**; Easter shop stock (§5.4) | [FAIRWOOD §2.2], [FANSITES §§2, 4], [FRAMES1 §1] |
+| **Easter / Spring** | **Easter 2009 golden-egg mechanic:** find the Easter Bunny and he lays a small golden egg beside him; first to click it gets it; **limit one egg per user — plant it (it works like a seed) before getting another**; growing it yields a Bunny Costume, bunny ears alone, egg decorations on small stands, or the panda suit [research_helper_live_full.md]. **Springo** the bunny: say hi, play his **unscramble-words** game; free players get striped eggs, dotty eggs, bunny ears; V.I.G. get golden-egg contents. 2010: an **egg hunt in 7 named locations**; the Corridor chest → **pet Springo** or bunny suit; a **magical bunny whose colour matches your hair colour**; Easter shop stock (§5.4) | [FAIRWOOD §2.2], [FANSITES §§2, 4], [FRAMES1 §1] |
 | **St Patrick's** | **Mr O'Leafy**: follow the **rainbow** to the next location → a hole in the ground → his **gold stash** → click the pot of gold = **250 bonus**. Free: Clover wallpaper, Green Top Hats, Clover Specs. V.I.G.: Clover Roof, Purple Top Hat, Purple Clover Specs (Mar 2010 also added disco songs, §10.5) | [FAIRWOOD §2.2], [FANSITES §2] |
-| **Food Festival** | An event live ~Nov 2012 (Thanksgiving period), named in OysterWorld's tweets | [CONTEXT §3] |
-| **Standing/competitions** | GOTM (§14), monthly competitions (§14), **Beta Hat contest**, **art competition 2010** (postal entries to Asylum; Sep 2009 winners XSHAZX / 789QH97), **Treehouse Competition**, **Friendship Club Competition**, **Secret Code contest** (winning password "MajorBee2", winner Nicole2932), **Friendship Party** | [CONTEXT §§1, 4], [FANSITES §§1–2] |
+| **Food Festival** | Ran **Nov 2009** as well as ~Nov 2012: turkey replaces the tree on the loading screen, only Timber Town decorated/themed, a free item for members and non-members by clicking "cranberry" or winning it from the turkey, food seeds growable and sellable back to Alf at a small guaranteed profit but inedible, turkey jigsaw + painting scene [research_helper_live_full.md]. The ~Nov 2012 running (Thanksgiving period) is named in OysterWorld's tweets [CONTEXT §3] |
+| **Standing/competitions** | GOTM (§14), monthly competitions (§14), **Beta Hat contest**, **art competition 2010** (postal entries to Asylum; Sep 2009 winners — **conflicting claims:** XSHAZX / 789QH97 per [FANSITES §§1–2], but Helper names **LIZZIEMOORE1 and COOLYRE**, both hand-drawn, announced 2009-10-07 — possibly a separate round/category; both recorded, §19.3 [research_helper_live_full.md]), **Treehouse Competition**, **Friendship Club Competition**, **Secret Code contest** (winning password "MajorBee2", winner Nicole2932), **Friendship Party** | [CONTEXT §§1, 4], [FANSITES §§1–2] |
 
 ---
 
 ## 16. Day/night, NPCs, staff & Rangers
 
 ### 16.1 Day/night cycle
-Driven by **the player's own computer clock**: it gets **dark at 10 PM** and **torches
-light** [FANSITES §1]. Night plates exist for Town, Treehouse and the market (§4.3);
+Driven by **the player's own computer clock** wherever the player is: it gets **dark at
+10 PM** and **torches light** [FANSITES §1]; Helper confirms the mechanism directly — set
+your PC clock to 11 PM, wait a few seconds, and the moon comes out and lights come on
+(2009-05-14), and the same trick (clock to ~9 PM) shows Timber Town's night fireworks
+early (2009-11-05) [research_helper_live_full.md]. Events can override it: Halloween 2009
+was **permanent night** regardless of local time (§15) [research_helper_live_full.md]. Night plates exist for Town, Treehouse and the market (§4.3);
 implement as a clock-driven lighting layer, not fixed room art.
 
 ### 16.2 NPC roster
@@ -730,7 +772,7 @@ implement as a clock-driven lighting layer, not fixed room art.
 | **Pepe** (formerly **Peppy**) | The 16-locations quest NPC (§11.1). Renamed **Peppy → Pepe between 25 Jun and 17 Aug 2009**. MHTML material separately names **"Peppy the owl"** as the tutorial NPC, and an owl NPC stands in Town/Garden plates — whether the owl *is* Pepe is **not established** (§19) | [FANSITES §§1, 4], [FRAMES1 §4], [AUDIT rows 1, 3] |
 | **Springo** | Easter bunny (§15); also obtainable as a **pet** | [FAIRWOOD §2.2], [CONTEXT §1] |
 | **Queen Bee** | Busy Bee's taskmaster (§10.1) | [KONG] |
-| **Franky** | Halloween NPC, runs Jumble Words | [FAIRWOOD §1.2] |
+| **Franky / Frankie** | Halloween NPC, runs Jumble Words [FAIRWOOD §1.2]. Spelled **"Frankie"** in 2009, when he hosted the Halloween moderator competitions and gave out costumes — four years before the Oct 2013 Franky; whether one NPC throughout or a reused name is not established | [FAIRWOOD §1.2], [research_helper_live_full.md] |
 | **Santa** | Christmas NPC (Tunnel grotto; also seen in the Cave) | [AUDIT row 13], [FRAMES2 §2] |
 | **Mr O'Leafy** | St Patrick's NPC (§15) | [FAIRWOOD §2.2] |
 | **Turkey (GOBBLER)** | Thanksgiving NPC (§15) | [FANSITES §2] |
@@ -746,9 +788,15 @@ implement as a clock-driven lighting layer, not fixed room art.
 - **Rangers:** helpful players **voted in monthly (1–4 top votes)**, rewarded with a
   **special hat**; the full roster is **37 Rangers across 9 generations** (preserved in
   [FANSITES §1]'s companion GGX report). Rangers moderated forum groups alongside
-  Developers and Moderators [CONTEXT §4]. In **Jul 2010 Rangers were renamed Buddies**
-  (Ranger→Buddy hat rename) [FANSITES §2] — consistent with the server select's "Buddies
-  Online" [AUDIT S5]. The Rangers→Buddies change was controversial: GGX called a strike
+  Developers and Moderators [CONTEXT §4]. **Rangers were renamed Buddies in early
+  Nov 2009** — not Jul 2010 as earlier recorded here: a Ranger-hat redesign landed
+  2009-10-30, breaking news called for "volunteer guide" nominations on 2009-11-02, and
+  Rangers had been renamed "buddies" with a new hat **by 2009-11-10**; a poll found
+  **83% disliked** the rename (43% hated the new hat); the first Buddy was **TYLERD**
+  (2009-11-17) [research_helper_live_full.md]. The Jul 2010 [FANSITES §2] material
+  ("ranger hat or buddy hat or whatever we are calling it today") is the name still being
+  argued over months later, consistent with the server select's "Buddies Online"
+  [AUDIT S5]. The Rangers→Buddies change was controversial: GGX called a strike
   over suspended/de-rangered players (Naughty, Xana) and a **Ranger Badge promised ~8
   months and never delivered** [FANSITES §1] — social history a faithful community layer
   should know, not necessarily simulate.
@@ -909,6 +957,18 @@ the rebuild, visibly flagged as reconstructed, or recorded here as an approximat
   only [FRAMES2 §2].
 - **Play-Asia's disc date** (29 Jan 2010) conflicts with the UK shelf date (13 Nov 2009) —
   flagged, not resolved [DISC §2.2].
+- **Beta-hat winner date** (§1): Helper announces BRUNOMORAES as winner on **2009-04-23**;
+  [FANSITES §§1,4] dates the award **18 Jun 2009**, which Helper records as the hats'
+  delivery date. Announcement vs delivery would reconcile both, but no source says so
+  explicitly [research_helper_live_full.md].
+- **Beta membership expiry** (§9.4): expiring from **3 Oct 2009** [FANSITES §1] / expire
+  **30 Oct 2009** (Helper, 2009-10-02) vs announced end **30 Nov 2009** and actual end
+  **29 Nov 2009** (Helper, 2009-11-28/29) [research_helper_live_full.md].
+- **September 2009 art-competition winners** (§15): **XSHAZX / 789QH97** [FANSITES §§1–2]
+  vs **LIZZIEMOORE1 / COOLYRE** (Helper, announced 2009-10-07) — possibly separate
+  rounds/categories [research_helper_live_full.md].
+- **Tomato Dungeon / Tomato Bomb reopening** (§§1, 10.9): **30 May 2009** [FANSITES §1]
+  vs enterable again by **2009-05-12** [research_helper_live_full.md].
 
 ### 19.4 The current build's approximations (honest register)
 Where the shipped recreation (`play/`) had to choose without evidence, it chose as follows
